@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>A+ Handyman Services | Easley Handyman, SC</title>
+<meta name="description" content="Easley handyman for home repairs big and small, with 20 years of carpentry. Open 7 days. 10% off for new clients.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#C1272D; --redd:#961B20; --denim:#2C4F8C; --line:#C7D8F0; --paper:#FFFFFF; --pad:#F4F7FC; --ink:#1E2430; --graphite:#5A6170;
+  --disp:'Alfa Slab One',Rockwell,Georgia,serif; --body:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{font:17px/1.6 var(--body);color:var(--ink);background:var(--paper);padding-top:36px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+.demo{position:fixed;inset:0 0 auto 0;z-index:60;background:var(--denim);color:#E6EEFA;font:600 13px/1.3 var(--body);text-align:center;padding:10px 12px}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 19px/1.15 var(--body)}
+.logo b{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--red);color:#fff;font:400 20px var(--disp)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:8px;background:var(--red);color:#fff;font:700 16px var(--body);text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:var(--redd)}
+.btn.out{background:#fff;color:var(--denim);box-shadow:inset 0 0 0 2px var(--denim)}
+
+/* notebook hero */
+.hero{background:#fff repeating-linear-gradient(180deg,transparent 0 33px,var(--line) 33px 34px);position:relative;border-bottom:1px solid var(--line)}
+.hero::before{content:"";position:absolute;top:0;bottom:0;left:max(18px,calc(50% - 520px));width:2px;background:#E8A0A3}
+.hero .wrap{position:relative;display:grid;gap:20px;padding-block:44px 54px;padding-left:44px}
+h1{font:400 clamp(38px,6.6vw,72px)/1.04 var(--disp);color:var(--denim);max-width:14ch;text-wrap:balance}
+.lede{font-size:19px;max-width:46ch;margin:16px 0 22px;background:rgba(255,255,255,.85)}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.stamp{width:clamp(150px,26vw,230px);justify-self:start;transform:rotate(-8deg)}
+.stamp svg{display:block;width:100%;height:auto}
+.pop{animation:pop .5s .3s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes pop{from{transform:scale(1.6);opacity:0}to{transform:none;opacity:1}}
+@media(min-width:860px){.hero .wrap{grid-template-columns:1fr auto;align-items:center}.stamp{justify-self:end}}
+.offer{background:var(--red);color:#fff}
+.offer .wrap{padding-block:14px;font-weight:700;font-size:18px;display:flex;gap:10px 20px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+
+section{padding:62px 0}
+h2{font:400 clamp(28px,4vw,40px)/1.1 var(--disp);color:var(--denim);max-width:22ch;text-wrap:balance}
+.sub{max-width:58ch;margin-top:8px;color:var(--graphite)}
+
+.jobs{display:grid;gap:18px;margin-top:28px}
+@media(min-width:800px){.jobs{grid-template-columns:repeat(3,1fr)}}
+.job{background:var(--pad);border-radius:12px;padding:22px;border-left:6px solid var(--denim)}
+.job h3{font:700 22px/1.2 var(--body);margin-bottom:6px}
+
+/* report card */
+.card{margin-top:28px;border:2px solid var(--denim);border-radius:10px;overflow:hidden;max-width:760px}
+.card caption{caption-side:top;text-align:left;background:var(--denim);color:#fff;font-weight:700;padding:12px 16px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;width:42%;background:var(--pad)}
+td.g{font:400 26px/1 var(--disp);color:var(--red);width:80px;text-align:center}
+tr:last-child th,tr:last-child td{border-bottom:0}
+
+.tb{background:var(--pad)}
+.tb .wrap{display:grid;gap:36px;align-items:center}
+@media(min-width:860px){.tb .wrap{grid-template-columns:1fr 340px}}
+.phone{width:min(320px,100%);margin-inline:auto;border-radius:38px;background:#2B3140;padding:12px}
+.screen{background:#fff;border-radius:28px;padding:18px 14px 22px;min-height:460px;display:flex;flex-direction:column;gap:10px;font-size:15px}
+.ph-top{display:flex;align-items:center;gap:8px;font-weight:700;padding-bottom:10px;border-bottom:1px solid #E3E8F0}
+.ph-top i{width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-style:normal;font-size:13px}
+.missed{align-self:center;font:600 13px var(--body);color:var(--redd);background:#FCEBEC;padding:4px 10px;border-radius:999px}
+.bub{max-width:84%;padding:10px 13px;border-radius:16px;line-height:1.4}
+.bub.in{background:#EDF2FA;align-self:flex-start;border-bottom-left-radius:4px}
+.bub.out{background:var(--denim);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.when{margin-top:auto;text-align:center;color:var(--graphite);font-size:13px}
+
+.revs{display:grid;gap:18px;margin-top:26px}
+@media(min-width:820px){.revs{grid-template-columns:repeat(3,1fr)}}
+.rev{padding:22px;border-radius:10px;border:2px dashed var(--line);background:#fff repeating-linear-gradient(180deg,transparent 0 27px,#EEF3FA 27px 28px)}
+.rev footer{margin-top:10px;font-weight:600;color:var(--graphite);font-size:15px}
+.note{display:inline-block;margin-top:14px;font-weight:600;font-size:14px;background:#FCEBEC;color:var(--redd);padding:6px 12px;border-radius:6px}
+
+.split{display:grid;gap:36px}
+@media(min-width:900px){.split{grid-template-columns:1.1fr .9fr}}
+form{border:2px solid var(--denim);border-radius:12px;padding:24px;display:grid;gap:16px}
+.f{display:grid;gap:6px}
+label{font-weight:600;font-size:16px}
+input,textarea{font:16px var(--body);padding:12px 14px;border:1.5px solid #AFC3E2;border-radius:8px;background:#fff;color:var(--ink);width:100%}
+input[type=file]{padding:10px}
+input:user-invalid,textarea:user-invalid{border-color:#B2402A}
+.two{display:grid;gap:16px}@media(min-width:560px){.two{grid-template-columns:1fr 1fr}}
+.hint{font-size:14px;color:var(--graphite)}
+.msg{font-weight:600;color:var(--red)}
+.area h3{font:400 24px var(--disp);color:var(--denim);margin-bottom:6px}
+.scmap{width:100%;max-width:380px;height:auto;margin:8px 0}
+.m-state{fill:#DCE7F6;stroke:var(--denim);stroke-width:1.5}
+.m-dot{fill:var(--denim)}.m-halo{fill:var(--red);opacity:.25}.m-pin{fill:var(--red)}
+.m-label{font:700 16px var(--body);fill:var(--denim)}
+.hours{display:grid;grid-template-columns:auto 1fr;gap:4px 18px}
+footer.site{background:var(--denim);color:#DCE6F5;padding:34px 0 96px;font-size:15px}
+footer.site a{color:#fff}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:flex}
+.sticky .btn{flex:1;box-shadow:0 8px 22px rgba(193,39,45,.3)}
+@media(min-width:760px){.sticky{display:none}footer.site{padding-bottom:34px}}
+</style>
+</head>
+<body>
+<div class="demo" role="note">Demo preview built by David — not the official site.</div>
+<header><div class="wrap">
+  <a class="logo" href="#top"><b aria-hidden="true">A+</b>A+ Handyman Services<br>Easley</a>
+  <a class="btn" href="tel:+18646906761">Call (864) 690-6761</a>
+</div></header>
+
+<main id="top">
+<section class="hero" style="padding:0"><div class="wrap">
+  <div>
+    <h1>Easley's handyman, graded A+.</h1>
+    <p class="lede">Home repairs big and small, backed by 20 years of carpentry. Open seven days a week, and new clients get 10% off.</p>
+    <div class="row">
+      <a class="btn" href="tel:+18646906761">Call (864) 690-6761</a>
+      <a class="btn out" href="#quote">Send a photo of the job</a>
+    </div>
+  </div>
+  <div class="stamp pop">
+    <svg viewBox="0 0 200 200" role="img" aria-label="Red A+ grade stamp">
+      <circle cx="100" cy="100" r="90" fill="none" stroke="#C1272D" stroke-width="8"/>
+      <circle cx="100" cy="100" r="76" fill="none" stroke="#C1272D" stroke-width="2"/>
+      <text x="100" y="122" text-anchor="middle" font-family="Alfa Slab One, Georgia, serif" font-size="76" fill="#C1272D">A+</text>
+      <text x="100" y="158" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-weight="700" font-size="16" fill="#C1272D">HANDYMAN</text>
+    </svg>
+  </div>
+</div></section>
+<div class="offer"><div class="wrap"><span>New clients: 10% off your first job</span><a href="tel:+18646906761" style="text-decoration:underline">Call to claim it</a></div></div>
+
+<section id="services"><div class="wrap">
+  <h2>Big jobs, small fixes, solid carpentry</h2>
+  <p class="sub">If something around the house needs fixing, A+ Handyman Services takes it on.</p>
+  <div class="jobs">
+    <article class="job"><h3>Small repairs</h3><p>The quick fixes that pile up on the to-do list.</p></article>
+    <article class="job"><h3>Bigger home repairs</h3><p>The projects that need more than an afternoon.</p></article>
+    <article class="job"><h3>Carpentry</h3><p>Twenty years of carpentry behind every cut.</p></article>
+  </div>
+</div></section>
+
+<section class="why"><div class="wrap">
+  <h2>The report card</h2>
+  <p class="sub">The facts behind the A+.</p>
+  <div class="card">
+    <table>
+      <caption>A+ Handyman Services · Easley, SC</caption>
+      <tr><th scope="row">Experience</th><td>20 years in the business</td><td class="g">A+</td></tr>
+      <tr><th scope="row">Availability</th><td>Open 7 days: weekdays 8–5, weekends 9–5</td><td class="g">A+</td></tr>
+      <tr><th scope="row">New-client offer</th><td>10% off for new clients</td><td class="g">A+</td></tr>
+      <tr><th scope="row">Reviews</th><td>5-star reviews on Yellow Pages</td><td class="g">A+</td></tr>
+    </table>
+  </div>
+</div></section>
+
+<section class="tb"><div class="wrap">
+  <div>
+    <h2>Never miss a call — we text you back in seconds</h2>
+    <p class="sub">When the drill's running, the phone goes unanswered. Missed-call text-back sends the caller a text right away and asks for a photo, so the job stays with A+ instead of the next handyman.</p>
+  </div>
+  <div class="phone" role="img" aria-label="Phone mock-up: a missed call, then an instant text from A+ Handyman Services and a reply from the caller.">
+    <div class="screen" aria-hidden="true">
+      <div class="ph-top"><i>A+</i>A+ Handyman Services</div>
+      <p class="missed">Missed call, 10:05 AM</p>
+      <p class="bub in">Hi, this is A+ Handyman Services. We're on a job right now. What needs fixing? A photo helps!</p>
+      <p class="bub out">Back door sticks and the trim is coming loose. Photo attached.</p>
+      <p class="bub in">Got it, thanks. We'll call you back today to set a time.</p>
+      <p class="when">Sample conversation</p>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Sample reviews</h2>
+  <p class="sub">Placeholders showing where real customer reviews would go.</p>
+  <div class="revs">
+    <blockquote class="rev"><p>"Sample review: fixed three things in one visit and cleaned up after."</p><footer>Sample customer, Easley</footer></blockquote>
+    <blockquote class="rev"><p>"Sample review: great carpentry work on our porch."</p><footer>Sample customer, Easley</footer></blockquote>
+    <blockquote class="rev"><p>"Sample review: came out on a Saturday, which saved us."</p><footer>Sample customer, Pickens County</footer></blockquote>
+  </div>
+  <span class="note">Placeholder text, not real reviews</span>
+</div></section>
+
+<section id="quote"><div class="wrap split">
+  <form id="qf" novalidate aria-labelledby="qh">
+    <h2 id="qh" style="font-size:30px">Send a photo of the job</h2>
+    <div class="two">
+      <div class="f"><label for="n">Name *</label><input id="n" name="name" autocomplete="name" required></div>
+      <div class="f"><label for="p">Phone *</label><input id="p" name="tel" type="tel" autocomplete="tel" required></div>
+    </div>
+    <div class="f"><label for="d">What needs fixing?</label><textarea id="d" name="details" rows="4"></textarea></div>
+    <div class="f"><label for="ph">Photos (optional)</label><input id="ph" name="photos" type="file" accept="image/*" multiple><span class="hint">A picture or two helps us quote faster.</span></div>
+    <button class="btn" type="submit">Send job details</button>
+    <p class="msg" id="qm" role="status"></p>
+  </form>
+  <div class="area">
+    <h3>Service area</h3>
+    <p>Easley and nearby.</p>
+    <svg class="scmap" viewBox="0 0 400 320" role="img" aria-label="Map of South Carolina with a pin at Easley"><path d="M31.8,30.3L57.2,22.2L59.1,23.9L66.9,19.1L75.0,15.3L82.3,13.5L84.2,14.2L87.6,10.0L89.0,13.2L95.4,11.5L147.8,13.9L177.1,15.2L192.5,16.2L193.0,20.5L191.1,24.4L192.5,26.1L200.8,20.2L212.6,36.3L211.4,47.3L261.1,48.1L281.7,48.6L298.8,48.7L323.3,73.2L331.9,82.6L361.0,111.9L386.9,138.7L383.3,139.3L373.2,143.4L365.7,148.8L355.9,158.6L350.9,165.0L349.0,168.6L344.5,173.3L340.6,180.9L337.0,195.0L337.8,199.4L335.9,203.3L331.9,207.1L325.5,210.4L323.0,218.3L318.3,217.5L313.5,218.8L310.5,215.6L306.0,218.3L303.2,223.4L304.1,225.9L306.3,225.1L306.3,227.8L302.1,229.4L297.1,233.0L294.6,237.2L285.1,242.0L282.3,238.9L279.2,239.5L278.9,242.1L283.7,243.9L282.3,248.7L275.3,252.9L273.4,256.1L270.6,255.7L263.9,257.5L259.1,262.3L257.5,260.8L247.4,268.1L245.2,266.4L241.0,268.7L240.4,266.3L236.8,266.3L235.7,269.7L239.9,276.5L237.9,282.5L229.0,287.5L223.7,289.1L223.2,285.8L217.9,282.5L214.8,284.3L214.2,286.8L217.6,288.0L221.5,292.8L217.3,298.1L210.3,302.9L207.8,302.9L203.1,308.3L204.5,310.0L202.0,309.7L195.8,303.9L192.7,305.3L186.9,302.5L185.5,297.5L186.6,295.4L183.5,290.0L186.3,286.4L184.7,280.3L179.4,272.1L180.5,269.3L174.1,262.8L167.1,258.8L163.7,254.9L165.1,251.6L164.0,247.7L163.7,243.4L162.6,240.8L162.6,233.9L160.1,232.7L159.6,228.7L156.2,223.6L157.6,218.1L152.3,214.6L147.8,209.9L145.3,210.0L137.8,205.6L135.6,201.9L136.1,198.6L133.0,199.0L129.4,195.6L130.5,193.2L122.7,186.5L123.8,183.9L122.7,180.8L124.7,177.3L123.6,175.4L119.4,173.2L114.4,165.7L109.6,162.7L106.3,162.6L102.6,159.5L102.4,156.2L99.9,152.9L98.7,148.0L90.6,140.0L82.6,135.8L77.3,130.0L74.7,129.9L71.7,121.7L67.8,117.8L65.5,112.4L62.2,110.5L60.2,105.0L60.2,100.8L57.2,96.6L56.3,92.6L53.0,90.1L52.1,84.9L49.9,79.8L47.7,78.8L39.9,80.1L33.5,75.9L27.0,67.5L22.3,67.0L13.9,60.3L13.1,55.1L15.3,53.0L15.0,50.1L22.3,41.6L30.9,36.1L31.8,30.3Z" class="m-state"/><circle cx="63" cy="41.3" r="2.6" class="m-dot"/><circle cx="64.1" cy="50.3" r="2.6" class="m-dot"/><circle cx="79.6" cy="49.9" r="2.6" class="m-dot"/><circle cx="71.2" cy="46.4" r="10" class="m-halo"/><circle cx="71.2" cy="46.4" r="5" class="m-pin"/><text x="85.2" y="51.4" class="m-label">Easley</text></svg>
+    <h3 style="margin-top:14px">Hours</h3>
+    <div class="hours"><span>Mon–Fri</span><span>8am–5pm</span><span>Sat–Sun</span><span>9am–5pm</span></div>
+    <p style="margin-top:16px">107 Arlington Ave, Easley, SC 29640<br><a href="tel:+18646906761">(864) 690-6761</a></p>
+  </div>
+</div></section>
+</main>
+<footer class="site"><div class="wrap">
+  <p><strong>A+ Handyman Services</strong> · Easley, SC · <a href="tel:+18646906761">(864) 690-6761</a></p>
+  <p style="margin-top:8px">Demo preview built by David. Swap in your real logo, colors and job photos.</p>
+</div></footer>
+<div class="sticky"><a class="btn" href="tel:+18646906761">Call (864) 690-6761</a></div>
+<script>
+document.getElementById('qf').addEventListener('submit',e=>{e.preventDefault();const f=e.target;if(!f.checkValidity()){f.reportValidity();return}document.getElementById('qm').textContent='This is a demo form, so nothing was sent. Please call (864) 690-6761.'});
+</script>
+</body>
+</html>
