@@ -47,5 +47,8 @@ Every `.md` file and `leads/` stay off the live site via `.assetsignore`.
 ## Outreach emails (David's approved format)
 - Email is the preferred channel. Structure: specific hook from their own materials → "My name is David, and I'm a solo web designer near Clemson. I went ahead and built <Business> a free demo website…" + link → "It's a first draft, so anything can change: colors, photos, wording or pages." → "Beyond the website, I help local businesses with:" bullets (missed-call text-back tailored to their trade, Google Business Profile and local SEO, automatic review requests) → "And if there's something else on your wish list, I'm happy to build around whatever your business needs." → soft ask for a 10-minute look.
 - Offer missed-call text-back only (no AI call-back bot). No prices.
-- Signature: Thanks, / David / Solo Web Designer, Clemson, SC / 706-362-3685 · dilopez49224@gmail.com / (Email is the best way to reach me.)
-- Create Gmail drafts only; David sends them himself. Delete outdated drafts when replacing them.
+- If no demo exists yet, the first email asks whether they'd like a free demo instead of linking one.
+- Signature: Thanks, / David / Solo Web Designer, Clemson, SC / 706-362-3685 (texts are best) · dilopez49224@gmail.com / 436 Maverick Drive, Central, SC 29630 (CAN-SPAM mailing address; replace with a PO box when he has one), then the opt-out line: Not interested? Just reply "no thanks" and I won't email again.
+- Sending (approved by David, Dec 1 2026): show David 2-3 previews, then a separate review agent checks every email against the Lead Tracker (exact To address, facts, footer) and sends the ones that pass, one recipient per message, ≤40/day. Log every send in the Lead Tracker.
+- Only send to emails actually published somewhere (never guessed). YellowPages-only emails bounced ~22% on Dec 1: verify scraped addresses before sending.
+- Flow: email first; if no reply after 3 days, call.
