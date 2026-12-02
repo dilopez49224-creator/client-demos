@@ -4,210 +4,221 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Christy's Classy Cleaning | House &amp; construction cleaning in Seneca, SC</title>
-<meta name="description" content="House cleaning, maid service, construction clean-up and commercial cleaning in Seneca and Oconee County. Evenings and weekends available.">
+<title>Christy's Classy Cleaning and Carpentry Services | Seneca, SC</title>
+<meta name="description" content="If it needs to be clean, Christy can clean it: homes, rentals, businesses, campers and vehicles around Seneca, plus general home repairs and carpentry.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Gelasio:wght@500;600;700&family=Lexend:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Crimson+Pro:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --blush:#F5DFDB; --petal:#FBF1EF; --rose:#A9475E; --wine:#7A2E42; --char:#2F2A2C; --stone:#6D6265; --white:#FFFDFC;
-  --script:'Parisienne',cursive; --disp:'Gelasio',Georgia,serif; --body:'Lexend',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --rose:#d47d86; --roseD:#A4505B; --dusty:#bf8d85; --cocoa:#5a452a; --cocoaD:#3F301D; --cream:#fff6ed; --blush:#efb3ad; --petal:#FBE6E2;
+  --script:'Dancing Script',cursive; --body:'Crimson Pro',Georgia,'Times New Roman',serif;
 }
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-body{font:400 17px/1.65 var(--body);color:var(--char);background:var(--white);padding-top:36px}
+body{font:20px/1.6 var(--body);color:var(--cocoa);background:var(--cream);padding-top:40px;overflow-x:hidden}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
-.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
-.demo{position:fixed;inset:0 0 auto 0;z-index:60;background:var(--wine);color:#FCE9EC;font:500 13px/1.3 var(--body);text-align:center;padding:10px 12px}
-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px;flex-wrap:wrap}
-.logo{font:400 34px/1 var(--script);color:var(--rose);text-decoration:none}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;background:var(--rose);color:#fff;font:600 16px var(--body);text-decoration:none;border:0;cursor:pointer}
-.btn:hover{background:var(--wine)}
-.btn.line{background:transparent;color:var(--wine);box-shadow:inset 0 0 0 1.5px var(--wine)}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--roseD);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.demo{position:fixed;inset:0 0 auto 0;z-index:60;background:var(--cocoaD);color:var(--cream);font:600 15px/1.3 var(--body);text-align:center;padding:10px 12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:999px;background:var(--cocoa);color:var(--cream);font:700 18px var(--body);text-decoration:none;border:0;cursor:pointer;letter-spacing:.01em}
+.btn:hover{background:var(--cocoaD)}
+.btn.rose{background:var(--roseD)}.btn.rose:hover{background:#8A404A}
+.btn.ghost{background:transparent;color:var(--cocoa);box-shadow:inset 0 0 0 2px var(--cocoa)}
 
-/* hero: a calling card */
-.hero{background:linear-gradient(180deg,var(--blush) 0 72%,var(--white) 72%);padding:36px 0 40px}
-.card{position:relative;background:var(--white);border-radius:4px;padding:40px 26px 34px;max-width:760px;box-shadow:0 18px 40px rgba(122,46,66,.14)}
-.card::after{content:"";position:absolute;inset:10px;border:1px solid #E7C3C9;border-radius:2px;pointer-events:none}
-.card .script{font:400 clamp(44px,8vw,76px)/1 var(--script);color:var(--rose)}
-h1{font:600 clamp(30px,4.6vw,48px)/1.12 var(--disp);margin-top:12px;max-width:20ch;text-wrap:balance}
-.lede{margin:14px 0 22px;color:var(--stone);max-width:50ch}
-.row{display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:1}
-.avail{display:grid;gap:10px;margin-top:26px;max-width:760px}
-@media(min-width:700px){.avail{grid-template-columns:repeat(3,1fr)}}
-.avail div{background:var(--petal);border-radius:12px;padding:14px 16px}
-.avail b{display:block;font:600 19px var(--disp);color:var(--wine)}
-.avail span{font-size:15px;color:var(--stone)}
+/* the lattice stripe + pearls from her business card */
+.lattice{background:
+  repeating-linear-gradient(45deg,transparent 0 9px,rgba(255,246,237,.55) 9px 11px),
+  repeating-linear-gradient(-45deg,transparent 0 9px,rgba(255,246,237,.55) 9px 11px),var(--rose)}
+.pearls{background:radial-gradient(circle at 50% 50%,#fff 0 3px,#F1E4DA 4px 5px,transparent 6px) 0 0/14px 16px repeat-y}
+.lace{height:18px;background:radial-gradient(circle at 10px 0,transparent 8px,var(--dusty) 8.5px 10px,transparent 10.5px) 0 0/20px 18px repeat-x}
+
+/* hero: her card, enlarged */
+.hero{padding:26px 0 56px}
+.card{position:relative;max-width:940px;display:grid;grid-template-columns:34px 14px 1fr;background:#FFFBF6;border-radius:6px;box-shadow:0 1px 0 #EAD8C8,0 18px 40px -18px rgba(90,69,42,.35);overflow:hidden}
+.card .lattice{grid-row:1/3}
+.card .pearls{grid-row:1/3}
+.card-in{padding:26px 22px 28px 14px;display:grid;gap:6px}
+.top{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.top img{width:120px;height:auto;border-radius:10px}
+h1{font:700 clamp(46px,9vw,92px)/1 var(--script);color:var(--roseD);margin-top:6px}
+.and{font:italic 500 22px var(--body);color:var(--dusty)}
+.motto{font:600 clamp(24px,3.6vw,34px)/1.2 var(--body);color:var(--cocoa);margin:14px 0 4px;max-width:24ch}
+.lede{max-width:48ch;margin-bottom:18px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+@media(max-width:520px){.card .row .btn{flex:1 1 100%}}
+.card .lace{grid-column:1/-1}
+@media(min-width:880px){.card{grid-template-columns:54px 18px 1fr}.card-in{padding:44px 48px 46px 22px}}
 
 section{padding:64px 0}
-h2{font:600 clamp(28px,4vw,40px)/1.15 var(--disp);max-width:22ch;text-wrap:balance}
-.sub{color:var(--stone);max-width:56ch;margin-top:8px}
+h2{font:600 clamp(32px,4.6vw,46px)/1.1 var(--body);color:var(--cocoa);max-width:22ch}
+.sub{max-width:58ch;margin-top:10px;color:#6E5A42}
 
-/* services as a two-column menu */
-.menu{margin-top:30px;display:grid;gap:0;border-top:1px solid #EBD2D6}
-@media(min-width:780px){.menu{grid-template-columns:1fr 1fr;column-gap:48px}}
-.item{padding:20px 0;border-bottom:1px solid #EBD2D6;display:grid;grid-template-columns:42px 1fr;gap:14px;align-items:start}
-.item svg{width:42px;height:42px}
-.item h3{font:600 22px/1.2 var(--disp);color:var(--wine)}
-.item p{color:var(--stone);margin-top:4px}
+/* services: "homes, rentals, businesses, campers, vehicles" as a ribbon list */
+.places{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 30px;list-style:none;padding:0}
+.places li{font:600 20px var(--body);padding:8px 20px;border-radius:999px;background:var(--petal);border:1.5px solid var(--blush)}
+.two-col{display:grid;gap:22px}
+@media(min-width:820px){.two-col{grid-template-columns:1fr 1fr}}
+.panel{background:#fff;border-radius:6px;padding:24px 26px;border-top:6px solid var(--rose)}
+.panel.wood{border-top-color:var(--cocoa)}
+.panel h3{font:700 26px/1.2 var(--body);margin-bottom:10px}
+.panel ul{padding-left:22px;display:grid;gap:4px}
+.panel li::marker{color:var(--roseD)}
 
 .why{background:var(--petal)}
-.why .wrap{display:grid;gap:30px}
-@media(min-width:860px){.why .wrap{grid-template-columns:.9fr 1.1fr;align-items:start}}
-.why ul{list-style:none;padding:0;display:grid;gap:18px}
-.why li{display:grid;grid-template-columns:28px 1fr;gap:12px}
-.why li::before{content:"";width:22px;height:22px;margin-top:4px;border-radius:50%;background:var(--rose) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' stroke='white' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/16px no-repeat}
-.why li b{font-weight:600}
+.whys{display:grid;gap:0;margin-top:26px;list-style:none;padding:0}
+@media(min-width:820px){.whys{grid-template-columns:repeat(3,1fr);gap:28px}}
+.whys li{padding:18px 0;border-bottom:1.5px dashed var(--dusty)}
+@media(min-width:820px){.whys li{border-bottom:0;border-left:1.5px dashed var(--dusty);padding:6px 0 6px 22px}}
+.whys b{display:block;font:700 24px/1.2 var(--body);color:var(--roseD)}
 
 /* text-back */
 .tb .wrap{display:grid;gap:36px;align-items:center}
 @media(min-width:860px){.tb .wrap{grid-template-columns:1fr 340px}}
-.phone{width:min(320px,100%);margin-inline:auto;border-radius:40px;background:#E9CDD2;padding:11px}
-.screen{background:#fff;border-radius:30px;padding:18px 14px 22px;min-height:460px;display:flex;flex-direction:column;gap:10px;font-size:15px}
-.ph-top{display:flex;align-items:center;gap:8px;font-weight:600;padding-bottom:10px;border-bottom:1px solid #F0DDE0}
-.ph-top i{width:30px;height:30px;border-radius:50%;background:var(--rose);color:#fff;display:grid;place-items:center;font:400 20px var(--script)}
-.missed{align-self:center;font:500 13px var(--body);color:#A12B3A;background:var(--petal);padding:4px 10px;border-radius:999px}
-.bub{max-width:84%;padding:10px 13px;border-radius:18px;line-height:1.4}
+.phone{width:min(320px,100%);margin-inline:auto;border-radius:40px;background:var(--cocoaD);padding:12px}
+.screen{background:#FFF9F4;border-radius:30px;padding:18px 14px 22px;min-height:470px;display:flex;flex-direction:column;gap:10px;font-size:17px}
+.ph-top{display:flex;align-items:center;gap:8px;font-weight:700;padding-bottom:10px;border-bottom:1px solid #EEDCD2}
+.ph-top i{width:30px;height:30px;border-radius:50%;background:var(--rose);display:grid;place-items:center;font:700 16px var(--script);color:#fff;font-style:normal}
+.missed{align-self:center;font:600 15px var(--body);color:var(--roseD);background:#fff;padding:3px 12px;border-radius:999px}
+.bub{max-width:85%;padding:10px 13px;border-radius:16px;line-height:1.35}
 .bub.in{background:var(--petal);align-self:flex-start;border-bottom-left-radius:4px}
-.bub.out{background:var(--rose);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
-.when{margin-top:auto;text-align:center;color:var(--stone);font-size:13px}
+.bub.out{background:var(--cocoa);color:var(--cream);align-self:flex-end;border-bottom-right-radius:4px}
+.when{margin-top:auto;text-align:center;font-size:15px;color:#7A6650}
 
-.revs{display:grid;gap:18px;margin-top:26px}
+.revs{display:grid;gap:18px;margin-top:28px}
 @media(min-width:820px){.revs{grid-template-columns:repeat(3,1fr)}}
-.rev{padding:24px 22px;border-radius:14px;border:1.5px dashed #DDB3BB;background:#fff}
-.rev p{font:500 18px/1.5 var(--disp)}
-.rev footer{margin-top:10px;color:var(--stone);font-size:15px}
-.note{display:inline-block;margin-top:14px;font-weight:500;font-size:14px;background:var(--petal);color:var(--wine);padding:6px 12px;border-radius:999px}
+.rev{background:#fff;padding:24px;border-radius:6px;border:1.5px dashed var(--blush)}
+.rev p{font-style:italic}
+.rev footer{margin-top:10px;font-weight:600;font-size:17px;color:#7A6650}
+.note{display:inline-block;margin-top:14px;font:600 16px var(--body);background:#fff;color:var(--roseD);padding:4px 14px;border-radius:999px;border:1px solid var(--blush)}
 
-.split{display:grid;gap:36px}
+.split{display:grid;gap:40px}
 @media(min-width:900px){.split{grid-template-columns:1.1fr .9fr}}
-form{background:var(--petal);border-radius:18px;padding:26px;display:grid;gap:16px}
+form{background:#fff;border-radius:6px;padding:26px;display:grid;gap:16px;border-left:10px solid var(--rose)}
 .f{display:grid;gap:6px}
-label{font-weight:500;font-size:16px}
-input,select,textarea{font:16px var(--body);padding:12px 14px;border:1.5px solid #E0BFC5;border-radius:10px;background:#fff;color:var(--char);width:100%}
-input:user-invalid,textarea:user-invalid{border-color:#B2402A}
+label,legend{font-weight:700;font-size:18px}
+input,select,textarea{font:18px var(--body);padding:11px 14px;border:1.5px solid #DCC6B6;border-radius:8px;background:#FFFDFB;color:var(--cocoa);width:100%}
+input:user-invalid,textarea:user-invalid{border-color:#A2402F}
 .two{display:grid;gap:16px}@media(min-width:560px){.two{grid-template-columns:1fr 1fr}}
-.msg{font-weight:500;color:var(--wine)}
-.area h3{font:600 24px var(--disp);margin-bottom:6px}
-.scmap{width:100%;max-width:380px;height:auto;margin:8px 0}
-.m-state{fill:var(--blush);stroke:var(--rose);stroke-width:1.5}
-.m-dot{fill:var(--wine)}.m-halo{fill:var(--rose);opacity:.25}.m-pin{fill:var(--rose)}
-.m-label{font:600 16px var(--body);fill:var(--wine)}
+.msg{font-weight:700;color:var(--roseD)}
+.area h3{font:700 26px var(--body);margin-bottom:8px}
+.scmap{width:100%;max-width:400px;height:auto;margin:6px 0}
+.m-state{fill:var(--rose);stroke:var(--roseD);stroke-width:1}
+.m-dot{fill:var(--cocoa)}.m-halo{fill:#fff;opacity:.85}.m-pin{fill:var(--cocoa)}
+.m-label{font:700 19px var(--body);fill:var(--cocoaD);paint-order:stroke;stroke:#fff;stroke-width:4px}
 .hours{display:grid;grid-template-columns:auto 1fr;gap:4px 18px}
-footer.site{background:var(--char);color:#EADCDF;padding:34px 0 96px;font-size:15px}
+footer.site{background:var(--cocoaD);color:#F1E2D3;padding:36px 0 100px;font-size:17px}
 footer.site a{color:#fff}
 .sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:flex}
-.sticky .btn{flex:1;box-shadow:0 8px 22px rgba(122,46,66,.3)}
-@media(min-width:760px){.sticky{display:none}footer.site{padding-bottom:34px}}
+.sticky .btn{flex:1;box-shadow:0 8px 24px rgba(63,48,29,.35)}
+@media(min-width:760px){.sticky{display:none}footer.site{padding-bottom:36px}}
 </style>
 </head>
 <body>
 <div class="demo" role="note">Demo preview built by David — not the official site.</div>
-<header><div class="wrap">
-  <a class="logo" href="#top">Christy's Classy Cleaning</a>
-  <a class="btn" href="tel:+18643249002">Call (864) 324-9002</a>
-</div></header>
 
 <main id="top">
 <section class="hero"><div class="wrap">
   <div class="card">
-    <div class="script" aria-hidden="true">Christy's</div>
-    <h1>A spotless home, handled with a little class.</h1>
-    <p class="lede">House cleaning and maid service, construction site clean-up and commercial cleaning around Seneca and Oconee County. 18 years of experience, with evening and weekend times available.</p>
-    <div class="row">
-      <a class="btn" href="tel:+18643249002">Call (864) 324-9002</a>
-      <a class="btn line" href="#quote">Request a cleaning</a>
+    <div class="lattice" aria-hidden="true"></div><div class="pearls" aria-hidden="true"></div>
+    <div class="card-in">
+      <div class="top">
+        <img src="img/logo-butterfly-badge.webp" width="170" height="110" alt="Pink butterfly with brown outlines from Christy's business card">
+        <a class="btn ghost" href="tel:+18643249002">Call (864) 324-9002</a>
+      </div>
+      <h1>Christy's Classy Cleaning</h1>
+      <p class="and">and Carpentry Services · Seneca, SC</p>
+      <p class="motto">If it needs to be clean, I can clean it.</p>
+      <p class="lede">Cleaning the way you want, and carpentry done by a pro. Homes, rentals, businesses, campers and vehicles, with plans for every budget.</p>
+      <div class="row">
+        <a class="btn rose" href="tel:+18643249002">Call Christy</a>
+        <a class="btn" href="#quote">Ask about a cleaning plan</a>
+      </div>
     </div>
-  </div>
-  <div class="avail" aria-label="When Christy's is available">
-    <div><b>Weeknights</b><span>Mon–Fri until 11pm</span></div>
-    <div><b>Saturdays</b><span>10am–11pm</span></div>
-    <div><b>Sundays</b><span>1pm–11pm</span></div>
+    <div class="lace" aria-hidden="true"></div>
   </div>
 </div></section>
 
-<section id="services"><div class="wrap">
-  <h2>What Christy's cleans</h2>
-  <div class="menu">
-    <div class="item"><svg viewBox="0 0 42 42" aria-hidden="true"><path d="M8 20L21 9l13 11v13H8z" fill="none" stroke="#A9475E" stroke-width="2.5" stroke-linejoin="round"/><rect x="17" y="24" width="8" height="9" fill="#F5DFDB" stroke="#A9475E" stroke-width="2"/></svg><div><h3>House cleaning</h3><p>Regular cleaning that keeps your home ready for company.</p></div></div>
-    <div class="item"><svg viewBox="0 0 42 42" aria-hidden="true"><path d="M21 6v18" stroke="#A9475E" stroke-width="2.5"/><path d="M12 24h18l-3 12H15z" fill="#F5DFDB" stroke="#A9475E" stroke-width="2.5" stroke-linejoin="round"/></svg><div><h3>Maid service</h3><p>Ongoing help with the everyday upkeep, on a schedule that suits you.</p></div></div>
-    <div class="item"><svg viewBox="0 0 42 42" aria-hidden="true"><path d="M7 33h28M10 33V20l11-7 11 7v13" fill="none" stroke="#A9475E" stroke-width="2.5" stroke-linejoin="round"/><path d="M15 26h12" stroke="#A9475E" stroke-width="2.5" stroke-dasharray="3 3"/></svg><div><h3>Construction site clean-up</h3><p>Dust, debris and leftovers cleared after builds and remodels.</p></div></div>
-    <div class="item"><svg viewBox="0 0 42 42" aria-hidden="true"><rect x="9" y="8" width="24" height="27" rx="2" fill="none" stroke="#A9475E" stroke-width="2.5"/><path d="M14 15h4M24 15h4M14 22h4M24 22h4M19 35v-6h4v6" stroke="#A9475E" stroke-width="2.5"/></svg><div><h3>Commercial &amp; clean-room cleaning</h3><p>Offices and specialty spaces that need careful, consistent cleaning.</p></div></div>
+<section id="services" style="padding-top:8px"><div class="wrap">
+  <h2>Nothing too big or small</h2>
+  <p class="sub">From a weekly house clean to a camper before the season, plus the small repairs you've been putting off.</p>
+  <ul class="places" aria-label="What Christy cleans"><li>Homes</li><li>Rentals</li><li>Businesses</li><li>Campers</li><li>Vehicles</li></ul>
+  <div class="two-col">
+    <div class="panel"><h3>Cleaning</h3><ul><li>House cleaning and maid service</li><li>Rental turnovers</li><li>Construction site clean-up</li><li>Commercial and clean-room cleaning</li><li>Campers and vehicles</li></ul></div>
+    <div class="panel wood"><h3>Carpentry &amp; repairs</h3><ul><li>General home repairs</li><li>Carpentry done by a pro</li><li>Fix-ups before or after a deep clean</li></ul></div>
   </div>
 </div></section>
+
+<div class="wrap"><div class="lace" aria-hidden="true"></div></div>
 
 <section class="why"><div class="wrap">
-  <h2>Why clients choose Christy's</h2>
-  <ul>
-    <li><span><b>18 years of experience.</b> Cleaning homes and job sites across Oconee County.</span></li>
-    <li><span><b>Evenings and weekends.</b> Open late every day, so cleaning fits around your schedule.</span></li>
-    <li><span><b>Homes, builds and businesses.</b> One cleaner for the house, the new construction and the office.</span></li>
-    <li><span><b>All major cards accepted.</b> Easy to pay, no cash runs.</span></li>
+  <h2>Why Seneca calls Christy</h2>
+  <ul class="whys">
+    <li><b>18 years</b>Cleaning homes and businesses around Seneca and Oconee County.</li>
+    <li><b>Evenings &amp; weekends</b>Open late most days, so cleaning fits around your schedule.</li>
+    <li><b>Every budget</b>Plans sized to what you need. All major cards taken.</li>
   </ul>
 </div></section>
 
 <section class="tb"><div class="wrap">
   <div>
     <h2>Never miss a call — we text you back in seconds</h2>
-    <p class="sub">Christy can't pick up mid-clean. With missed-call text-back, anyone who calls gets a friendly text right away, so they don't move on to the next cleaner.</p>
+    <p class="sub">Christy can't answer with gloves on in the middle of a clean. With missed-call text-back, the caller gets a friendly text right away, so the booking doesn't go to the next cleaner.</p>
   </div>
   <div class="phone" role="img" aria-label="Phone mock-up: a missed call, then an instant text from Christy's Classy Cleaning and a reply from the caller.">
     <div class="screen" aria-hidden="true">
       <div class="ph-top"><i>C</i>Christy's Classy Cleaning</div>
-      <p class="missed">Missed call, 6:48 PM</p>
-      <p class="bub in">Hi, this is Christy's Classy Cleaning! Sorry I missed you, I'm with a client. How can I help?</p>
-      <p class="bub out">We just finished a remodel and need the dust cleaned up before move-in.</p>
-      <p class="bub in">I'd be glad to help. I'll call you tonight to set up a time.</p>
+      <p class="missed">Missed call, 4:15 PM</p>
+      <p class="bub in">Hi, this is Christy's Classy Cleaning! Sorry I missed you, I'm finishing a job. What can I clean for you?</p>
+      <p class="bub out">Our lake rental needs a turnover clean Saturday, and a cabinet door is off its hinge.</p>
+      <p class="bub in">I can do both. Text me the address and I'll call you tonight to set it up.</p>
       <p class="when">Sample conversation</p>
     </div>
   </div>
 </div></section>
 
-<section><div class="wrap">
+<section style="padding-top:0"><div class="wrap">
   <h2>Sample reviews</h2>
-  <p class="sub">Placeholders showing where real client reviews would go.</p>
+  <p class="sub">Placeholders showing where real customer reviews would go.</p>
   <div class="revs">
-    <blockquote class="rev"><p>"Sample review: our house has never looked this good."</p><footer>Sample client, Seneca</footer></blockquote>
-    <blockquote class="rev"><p>"Sample review: she came on a Sunday after our remodel and it sparkled."</p><footer>Sample client, Oconee County</footer></blockquote>
-    <blockquote class="rev"><p>"Sample review: dependable, careful and kind."</p><footer>Sample client, Seneca</footer></blockquote>
+    <blockquote class="rev"><p>"Sample review: the house sparkled, and she fixed a sticky door while she was here."</p><footer>Sample customer, Seneca</footer></blockquote>
+    <blockquote class="rev"><p>"Sample review: our rental is guest-ready every single weekend."</p><footer>Sample customer, Clemson</footer></blockquote>
+    <blockquote class="rev"><p>"Sample review: she cleaned our camper top to bottom before our trip."</p><footer>Sample customer, Walhalla</footer></blockquote>
   </div>
   <span class="note">Placeholder text, not real reviews</span>
 </div></section>
 
-<section id="quote"><div class="wrap split">
+<section id="quote" style="padding-top:0"><div class="wrap split">
   <form id="qf" novalidate aria-labelledby="qh">
-    <h2 id="qh" style="font-size:30px">Request a cleaning</h2>
+    <h2 id="qh">Ask about a cleaning plan</h2>
     <div class="two">
       <div class="f"><label for="n">Name *</label><input id="n" name="name" autocomplete="name" required></div>
       <div class="f"><label for="p">Phone *</label><input id="p" name="tel" type="tel" autocomplete="tel" required></div>
     </div>
-    <div class="two">
-      <div class="f"><label for="t">Type of cleaning</label><select id="t" name="type"><option>House cleaning</option><option>Maid service</option><option>Construction clean-up</option><option>Commercial</option></select></div>
-      <div class="f"><label for="h">How often?</label><select id="h" name="freq"><option>One time</option><option>Weekly</option><option>Every two weeks</option><option>Monthly</option></select></div>
-    </div>
-    <div class="f"><label for="sq">Approximate square feet</label><input id="sq" name="sqft" inputmode="numeric"></div>
-    <div class="f"><label for="d">Anything we should know?</label><textarea id="d" name="details" rows="3"></textarea></div>
-    <button class="btn" type="submit">Send request</button>
+    <div class="f"><label for="w">What needs cleaning?</label>
+      <select id="w" name="what"><option>Home</option><option>Rental</option><option>Business</option><option>Camper</option><option>Vehicle</option><option>Construction clean-up</option><option>Home repair or carpentry</option></select></div>
+    <div class="f"><label for="d">Details</label><textarea id="d" name="details" rows="4" placeholder="Size, how often, any repairs"></textarea></div>
+    <button class="btn rose" type="submit">Send to Christy</button>
     <p class="msg" id="qm" role="status"></p>
   </form>
   <div class="area">
     <h3>Service area</h3>
+    <svg class="scmap" viewBox="0 0 400 320" role="img" aria-label="Map of South Carolina with a pin at Seneca"><path d="M31.8,30.3L57.2,22.2L59.1,23.9L66.9,19.1L75.0,15.3L82.3,13.5L84.2,14.2L87.6,10.0L89.0,13.2L95.4,11.5L147.8,13.9L177.1,15.2L192.5,16.2L193.0,20.5L191.1,24.4L192.5,26.1L200.8,20.2L212.6,36.3L211.4,47.3L261.1,48.1L281.7,48.6L298.8,48.7L323.3,73.2L331.9,82.6L361.0,111.9L386.9,138.7L383.3,139.3L373.2,143.4L365.7,148.8L355.9,158.6L350.9,165.0L349.0,168.6L344.5,173.3L340.6,180.9L337.0,195.0L337.8,199.4L335.9,203.3L331.9,207.1L325.5,210.4L323.0,218.3L318.3,217.5L313.5,218.8L310.5,215.6L306.0,218.3L303.2,223.4L304.1,225.9L306.3,225.1L306.3,227.8L302.1,229.4L297.1,233.0L294.6,237.2L285.1,242.0L282.3,238.9L279.2,239.5L278.9,242.1L283.7,243.9L282.3,248.7L275.3,252.9L273.4,256.1L270.6,255.7L263.9,257.5L259.1,262.3L257.5,260.8L247.4,268.1L245.2,266.4L241.0,268.7L240.4,266.3L236.8,266.3L235.7,269.7L239.9,276.5L237.9,282.5L229.0,287.5L223.7,289.1L223.2,285.8L217.9,282.5L214.8,284.3L214.2,286.8L217.6,288.0L221.5,292.8L217.3,298.1L210.3,302.9L207.8,302.9L203.1,308.3L204.5,310.0L202.0,309.7L195.8,303.9L192.7,305.3L186.9,302.5L185.5,297.5L186.6,295.4L183.5,290.0L186.3,286.4L184.7,280.3L179.4,272.1L180.5,269.3L174.1,262.8L167.1,258.8L163.7,254.9L165.1,251.6L164.0,247.7L163.7,243.4L162.6,240.8L162.6,233.9L160.1,232.7L159.6,228.7L156.2,223.6L157.6,218.1L152.3,214.6L147.8,209.9L145.3,210.0L137.8,205.6L135.6,201.9L136.1,198.6L133.0,199.0L129.4,195.6L130.5,193.2L122.7,186.5L123.8,183.9L122.7,180.8L124.7,177.3L123.6,175.4L119.4,173.2L114.4,165.7L109.6,162.7L106.3,162.6L102.6,159.5L102.4,156.2L99.9,152.9L98.7,148.0L90.6,140.0L82.6,135.8L77.3,130.0L74.7,129.9L71.7,121.7L67.8,117.8L65.5,112.4L62.2,110.5L60.2,105.0L60.2,100.8L57.2,96.6L56.3,92.6L53.0,90.1L52.1,84.9L49.9,79.8L47.7,78.8L39.9,80.1L33.5,75.9L27.0,67.5L22.3,67.0L13.9,60.3L13.1,55.1L15.3,53.0L15.0,50.1L22.3,41.6L30.9,36.1L31.8,30.3Z" class="m-state"/><circle cx="52.9" cy="60.2" r="2.6" class="m-dot"/><circle cx="35.3" cy="52.5" r="2.6" class="m-dot"/><circle cx="32.7" cy="61.9" r="2.6" class="m-dot"/><circle cx="42.1" cy="40.2" r="2.6" class="m-dot"/><circle cx="43.9" cy="60" r="11" class="m-halo"/><circle cx="43.9" cy="60" r="5.5" class="m-pin"/><text x="58.9" y="66" class="m-label">Seneca</text></svg>
     <p>Seneca and Oconee County.</p>
-    <svg class="scmap" viewBox="0 0 400 320" role="img" aria-label="Map of South Carolina with a pin at Seneca"><path d="M31.8,30.3L57.2,22.2L59.1,23.9L66.9,19.1L75.0,15.3L82.3,13.5L84.2,14.2L87.6,10.0L89.0,13.2L95.4,11.5L147.8,13.9L177.1,15.2L192.5,16.2L193.0,20.5L191.1,24.4L192.5,26.1L200.8,20.2L212.6,36.3L211.4,47.3L261.1,48.1L281.7,48.6L298.8,48.7L323.3,73.2L331.9,82.6L361.0,111.9L386.9,138.7L383.3,139.3L373.2,143.4L365.7,148.8L355.9,158.6L350.9,165.0L349.0,168.6L344.5,173.3L340.6,180.9L337.0,195.0L337.8,199.4L335.9,203.3L331.9,207.1L325.5,210.4L323.0,218.3L318.3,217.5L313.5,218.8L310.5,215.6L306.0,218.3L303.2,223.4L304.1,225.9L306.3,225.1L306.3,227.8L302.1,229.4L297.1,233.0L294.6,237.2L285.1,242.0L282.3,238.9L279.2,239.5L278.9,242.1L283.7,243.9L282.3,248.7L275.3,252.9L273.4,256.1L270.6,255.7L263.9,257.5L259.1,262.3L257.5,260.8L247.4,268.1L245.2,266.4L241.0,268.7L240.4,266.3L236.8,266.3L235.7,269.7L239.9,276.5L237.9,282.5L229.0,287.5L223.7,289.1L223.2,285.8L217.9,282.5L214.8,284.3L214.2,286.8L217.6,288.0L221.5,292.8L217.3,298.1L210.3,302.9L207.8,302.9L203.1,308.3L204.5,310.0L202.0,309.7L195.8,303.9L192.7,305.3L186.9,302.5L185.5,297.5L186.6,295.4L183.5,290.0L186.3,286.4L184.7,280.3L179.4,272.1L180.5,269.3L174.1,262.8L167.1,258.8L163.7,254.9L165.1,251.6L164.0,247.7L163.7,243.4L162.6,240.8L162.6,233.9L160.1,232.7L159.6,228.7L156.2,223.6L157.6,218.1L152.3,214.6L147.8,209.9L145.3,210.0L137.8,205.6L135.6,201.9L136.1,198.6L133.0,199.0L129.4,195.6L130.5,193.2L122.7,186.5L123.8,183.9L122.7,180.8L124.7,177.3L123.6,175.4L119.4,173.2L114.4,165.7L109.6,162.7L106.3,162.6L102.6,159.5L102.4,156.2L99.9,152.9L98.7,148.0L90.6,140.0L82.6,135.8L77.3,130.0L74.7,129.9L71.7,121.7L67.8,117.8L65.5,112.4L62.2,110.5L60.2,105.0L60.2,100.8L57.2,96.6L56.3,92.6L53.0,90.1L52.1,84.9L49.9,79.8L47.7,78.8L39.9,80.1L33.5,75.9L27.0,67.5L22.3,67.0L13.9,60.3L13.1,55.1L15.3,53.0L15.0,50.1L22.3,41.6L30.9,36.1L31.8,30.3Z" class="m-state"/><circle cx="35.3" cy="52.5" r="2.6" class="m-dot"/><circle cx="32.7" cy="61.9" r="2.6" class="m-dot"/><circle cx="42.1" cy="40.2" r="2.6" class="m-dot"/><circle cx="43.9" cy="60" r="10" class="m-halo"/><circle cx="43.9" cy="60" r="5" class="m-pin"/><text x="57.9" y="65" class="m-label">Seneca</text></svg>
-    <h3 style="margin-top:14px">Hours</h3>
-    <div class="hours"><span>Mon–Fri</span><span>8:30am–11pm</span><span>Saturday</span><span>10am–11pm</span><span>Sunday</span><span>1pm–11pm</span></div>
-    <p style="margin-top:16px"><a href="tel:+18643249002">(864) 324-9002</a></p>
+    <h3 style="margin-top:18px">Hours</h3>
+    <div class="hours"><span>Mon–Fri</span><span>8:30am–11pm</span><span>Sat</span><span>10am–11pm</span><span>Sun</span><span>1pm–11pm</span></div>
+    <p style="margin-top:18px">Seneca, SC 29678<br><a href="tel:+18643249002">(864) 324-9002</a></p>
   </div>
 </div></section>
 </main>
+
 <footer class="site"><div class="wrap">
-  <p><strong>Christy's Classy Cleaning</strong> · Seneca, SC · <a href="tel:+18643249002">(864) 324-9002</a></p>
-  <p style="margin-top:8px">Demo preview built by David. Swap in your real logo and colors.</p>
+  <p><strong>Christy's Classy Cleaning and Carpentry Services</strong> · Seneca, SC · <a href="tel:+18643249002">(864) 324-9002</a></p>
+  <p style="margin-top:8px">Demo preview built by David. Colors and butterfly taken from Christy's business card.</p>
 </div></footer>
-<div class="sticky"><a class="btn" href="tel:+18643249002">Call (864) 324-9002</a></div>
+<div class="sticky"><a class="btn rose" href="tel:+18643249002">Call (864) 324-9002</a></div>
 <script>
 document.getElementById('qf').addEventListener('submit',e=>{e.preventDefault();const f=e.target;if(!f.checkValidity()){f.reportValidity();return}document.getElementById('qm').textContent='This is a demo form, so nothing was sent. Please call (864) 324-9002.'});
 </script>

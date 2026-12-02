@@ -5,224 +5,243 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Rob's Honey Do's Handyman Services | Salem, SC</title>
-<meta name="description" content="Handyman and home repair in Salem and Oconee County. Carpentry, decks, fencing, drywall, plumbing, painting and more. Licensed and insured.">
+<meta name="description" content="No jobs too big, no jobs too small. Rob's Honey Do's handles carpentry, decks, fencing, drywall, painting, pressure washing and more around Salem and Oconee County.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Krona+One&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --orange:#D9601A; --burnt:#A9440C; --char:#2B2724; --board:#D8B88A; --board2:#C9A673; --sawdust:#FBF6EE; --steel:#6E7275; --ink:#231F1C;
-  --disp:'Zilla Slab',Rockwell,Georgia,serif; --body:'Nunito Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --orange:#ff9f00; --amber:#E08800; --crimson:#c2414f; --wine:#962F3B; --char:#2b2b2b; --muted:#5C5552; --white:#fff; --tint:#FFF6E8;
+  --disp:'Krona One',system-ui,sans-serif; --body:'Readex Pro',system-ui,-apple-system,'Segoe UI',sans-serif;
 }
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-body{font:17px/1.6 var(--body);color:var(--ink);background:var(--sawdust);padding-top:36px}
+body{font:17px/1.6 var(--body);color:var(--char);background:var(--white);padding-top:38px;overflow-x:hidden}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
-.wrap{max-width:1140px;margin:0 auto;padding:0 18px}
-.demo{position:fixed;inset:0 0 auto 0;z-index:60;background:var(--char);color:#F6E6D6;font:700 13px/1.3 var(--body);text-align:center;padding:10px 12px}
-.deal{background:var(--orange);color:#fff;font-weight:700;text-align:center;padding:10px 14px;font-size:16px}
-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px;flex-wrap:wrap}
-.logo{font:700 26px/1 var(--disp);color:var(--char);text-decoration:none}
-.logo span{color:var(--orange)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;background:var(--orange);color:#fff;font:800 16px var(--body);text-decoration:none;border:0;cursor:pointer;box-shadow:0 3px 0 var(--burnt)}
-.btn:hover{background:var(--burnt)}
-.btn.dark{background:var(--char);box-shadow:0 3px 0 #000}
-/* pegboard hero */
-.hero{background-color:var(--board);background-image:radial-gradient(circle at 12px 12px,#8F6B3E 3px,transparent 3.6px);background-size:24px 24px;border-block:8px solid var(--board2)}
-.hero .wrap{display:grid;gap:26px;padding-block:40px 48px}
-.sign{background:var(--sawdust);padding:26px 22px;border-radius:8px;box-shadow:0 10px 0 rgba(0,0,0,.12);max-width:640px}
-h1{font:700 clamp(36px,6.3vw,66px)/1.02 var(--disp);color:var(--char);text-wrap:balance}
-h1 em{font-style:normal;display:block;color:var(--orange)}
-.lede{font-size:19px;margin:14px 0 20px;max-width:46ch}
+:focus-visible{outline:3px solid var(--crimson);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.demo{position:fixed;inset:0 0 auto 0;z-index:60;background:var(--char);color:#fff;font:600 13px/1.35 var(--body);text-align:center;padding:10px 12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:14px;background:var(--crimson);color:#fff;font:600 16px var(--body);text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:var(--wine)}
+.btn.or{background:var(--orange);color:var(--char)}.btn.or:hover{background:var(--amber)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand svg{width:44px;height:44px;flex:none}
+.brand b{font:700 15px/1.15 var(--body);letter-spacing:.08em;color:var(--crimson);text-transform:uppercase}
+.brand b small{display:block;font:500 13px var(--body);letter-spacing:0;text-transform:none;color:var(--muted)}
+header .btn{min-height:44px;padding:0 16px;font-size:15px;white-space:nowrap}
+@media(max-width:460px){header .btn span{display:none}}
+
+/* hero: the four-line slogan, stacked like a rhyme, beside the diamond R */
+.hero{background:var(--tint);padding:36px 0 48px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;gap:26px;align-items:center}
+@media(min-width:900px){.hero .wrap{grid-template-columns:300px 1fr}}
+.diamond{width:min(220px,56vw);margin:0 auto}
+@media(min-width:900px){.diamond{width:280px}}
+.rhyme span{display:block}
+.rhyme{font:400 clamp(26px,5.2vw,52px)/1.16 var(--disp);letter-spacing:-.02em}
+.rhyme span:nth-child(2){color:var(--crimson);padding-left:1.2em}
+.rhyme span:nth-child(4){color:var(--crimson);padding-left:1.2em}
+.lede{font-size:19px;max-width:50ch;margin:20px 0 22px;color:var(--muted)}
 .row{display:flex;gap:12px;flex-wrap:wrap}
-.tools{width:100%;max-width:460px;justify-self:center}
-.tools svg{width:100%;height:auto;display:block}
-@media(min-width:900px){.hero .wrap{grid-template-columns:1.2fr .8fr;align-items:center}}
-section{padding:62px 0}
-h2{font:700 clamp(30px,4.4vw,44px)/1.08 var(--disp);color:var(--char);max-width:22ch;text-wrap:balance}
-.sub{max-width:58ch;margin-top:8px;color:#4A433D}
-/* tool tags */
-.tags{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;margin-top:30px;list-style:none;padding:0}
-.tag{position:relative;background:#fff;border:2px solid var(--char);border-radius:6px 6px 6px 6px;padding:26px 14px 12px;display:flex;flex-direction:column;gap:8px;min-height:120px}
-.tag::before{content:"";position:absolute;top:9px;left:50%;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--sawdust);border:2px solid var(--char)}
-.tag b{font:700 19px/1.15 var(--disp)}
-.tag a{margin-top:auto;font-weight:700;font-size:15px;color:var(--burnt);min-height:44px;display:flex;align-items:flex-end}
-/* why */
-.why{background:var(--char);color:#F4E9DC}
+.perks{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;list-style:none;padding:0}
+.perks li{font:600 15px var(--body);padding:6px 14px;border-radius:999px;background:#fff;border:2px solid var(--orange)}
+
+section{padding:68px 0}
+h2{font:400 clamp(26px,4vw,40px)/1.15 var(--disp);letter-spacing:-.02em;max-width:22ch}
+.sub{color:var(--muted);max-width:58ch;margin-top:12px}
+
+/* services: an actual honey-do list you can tick */
+.list{margin-top:30px;background:#fff;border:2px solid var(--char);border-radius:18px;padding:8px 22px 18px;box-shadow:8px 8px 0 var(--orange)}
+.list h3{font:700 18px var(--body);color:var(--crimson);margin:18px 0 6px}
+.cols{display:grid;gap:0 34px}
+@media(min-width:760px){.cols{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1020px){.cols{grid-template-columns:repeat(3,1fr)}}
+.task{display:flex;align-items:center;gap:12px;min-height:46px;border-bottom:1px dashed #E6D6C0;cursor:pointer;font-weight:500}
+.task input{appearance:none;width:22px;height:22px;border:2px solid var(--char);border-radius:6px;flex:none;display:grid;place-items:center;cursor:pointer;margin:0}
+.task input:checked{background:var(--orange);border-color:var(--orange)}
+.task input:checked::after{content:"";width:6px;height:11px;border:solid var(--char);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.task input:checked+span{text-decoration:line-through;text-decoration-color:var(--crimson);text-decoration-thickness:2px}
+.tally{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:18px;font-weight:600}
+
+.why{background:var(--char);color:#F3EEEA}
 .why h2{color:#fff}
-.why ul{list-style:none;padding:0;display:grid;gap:12px;margin-top:26px}
-@media(min-width:760px){.why ul{grid-template-columns:repeat(2,1fr)}}
-.why li{border-left:5px solid var(--orange);padding:6px 0 6px 16px;font-size:18px}
-.why li b{display:block;font:700 22px var(--disp);color:#fff}
+.whys{display:grid;gap:18px;margin-top:30px;list-style:none;padding:0}
+@media(min-width:780px){.whys{grid-template-columns:repeat(4,1fr)}}
+.whys li{border-top:4px solid var(--orange);padding-top:14px}
+.whys b{display:block;font:700 19px var(--body);color:#fff;margin-bottom:4px}
+
 /* text-back */
 .tb .wrap{display:grid;gap:36px;align-items:center}
-@media(min-width:860px){.tb .wrap{grid-template-columns:340px 1fr}}
-.phone{width:min(320px,100%);margin-inline:auto;border-radius:36px;background:#3A3531;padding:12px}
-.screen{background:#F4EFE8;border-radius:26px;padding:18px 14px 22px;min-height:460px;display:flex;flex-direction:column;gap:10px;font-size:15px}
-.ph-top{display:flex;align-items:center;gap:8px;font-weight:800;padding-bottom:10px;border-bottom:1px solid #E0D5C6}
-.ph-top i{width:30px;height:30px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-style:normal}
-.missed{align-self:center;font:700 13px var(--body);color:#A12B1A;background:#fff;padding:4px 10px;border-radius:999px}
-.bub{max-width:84%;padding:10px 13px;border-radius:16px;line-height:1.4}
-.bub.in{background:#fff;align-self:flex-start;border-bottom-left-radius:4px}
-.bub.out{background:var(--orange);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
-.when{margin-top:auto;text-align:center;color:var(--steel);font-size:13px}
-/* reviews */
-.revs{display:grid;gap:16px;margin-top:26px}
+@media(min-width:860px){.tb .wrap{grid-template-columns:1fr 340px}}
+.phone{width:min(320px,100%);margin-inline:auto;border-radius:40px;background:var(--char);padding:12px}
+.screen{background:#FBF7F2;border-radius:30px;padding:18px 14px 22px;min-height:470px;display:flex;flex-direction:column;gap:10px;font-size:15px}
+.ph-top{display:flex;align-items:center;gap:8px;font-weight:700;padding-bottom:10px;border-bottom:1px solid #EADFD2}
+.ph-top svg{width:30px;height:30px}
+.missed{align-self:center;font:600 13px var(--body);color:var(--crimson);background:#fff;padding:4px 10px;border-radius:999px}
+.bub{max-width:85%;padding:10px 13px;border-radius:16px;line-height:1.4}
+.bub.in{background:#fff;align-self:flex-start;border-bottom-left-radius:4px;border:1px solid #EADFD2}
+.bub.out{background:var(--orange);align-self:flex-end;border-bottom-right-radius:4px}
+.when{margin-top:auto;text-align:center;color:var(--muted);font-size:13px}
+
+.revs{display:grid;gap:16px;margin-top:28px}
 @media(min-width:820px){.revs{grid-template-columns:repeat(3,1fr)}}
-.rev{background:#fff;padding:22px;border-radius:6px;border:2px dashed var(--board2)}
-.rev footer{margin-top:10px;font-weight:700;color:var(--steel);font-size:15px}
-.note{display:inline-block;margin-top:14px;font-weight:700;font-size:14px;background:#FCE3CF;color:#7A3207;padding:6px 12px;border-radius:6px}
-/* quote */
-.split{display:grid;gap:36px}
+.rev{background:var(--tint);border-radius:18px;padding:22px}
+.rev footer{margin-top:12px;font-weight:600;color:var(--muted);font-size:15px}
+.note{display:inline-block;margin-top:14px;font:600 14px var(--body);background:#FCE9EB;color:var(--wine);padding:6px 12px;border-radius:8px}
+
+.split{display:grid;gap:40px}
 @media(min-width:900px){.split{grid-template-columns:1.1fr .9fr}}
-form{background:#fff;border:2px solid var(--char);border-radius:8px;padding:24px;display:grid;gap:16px}
+form{border:2px solid var(--char);border-radius:18px;padding:24px;display:grid;gap:16px}
 .f{display:grid;gap:6px}
-label{font-weight:700;font-size:16px}
-input,select,textarea{font:16px var(--body);padding:12px 14px;border:2px solid #CDBDA6;border-radius:6px;background:#fff;color:var(--ink);width:100%}
-input:user-invalid,textarea:user-invalid{border-color:#B2402A}
+label{font-weight:600;font-size:16px}
+input,textarea{font:16px var(--body);padding:12px 14px;border:1.5px solid #CDBFAF;border-radius:10px;background:#fff;color:var(--char);width:100%}
+input:user-invalid,textarea:user-invalid{border-color:var(--crimson)}
 .two{display:grid;gap:16px}@media(min-width:560px){.two{grid-template-columns:1fr 1fr}}
-.msg{font-weight:700;color:var(--burnt)}
-.area h3{font:700 26px var(--disp);margin-bottom:6px}
-.scmap{width:100%;max-width:380px;height:auto;margin:8px 0}
-.m-state{fill:#F2D9BE;stroke:var(--burnt);stroke-width:1.5}
-.m-dot{fill:var(--char)}.m-halo{fill:var(--orange);opacity:.3}.m-pin{fill:var(--orange)}
-.m-label{font:800 16px var(--body);fill:var(--char)}
+.msg{font-weight:600;color:var(--crimson)}
+.area h3{font:700 20px var(--body);margin-bottom:8px}
+.scmap{width:100%;max-width:400px;height:auto;margin:6px 0}
+.m-state{fill:var(--orange);stroke:var(--amber);stroke-width:1}
+.m-dot{fill:var(--char)}.m-halo{fill:#fff;opacity:.85}.m-pin{fill:var(--crimson)}
+.m-label{font:700 17px var(--body);fill:var(--char);paint-order:stroke;stroke:#fff;stroke-width:4px}
 .hours{display:grid;grid-template-columns:auto 1fr;gap:4px 18px}
-footer.site{background:var(--char);color:#E5D8C8;padding:34px 0 96px;font-size:15px}
+footer.site{background:var(--char);color:#E2DAD3;padding:36px 0 100px;font-size:15px}
 footer.site a{color:#fff}
 .sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:flex}
-.sticky .btn{flex:1}
-@media(min-width:760px){.sticky{display:none}footer.site{padding-bottom:34px}}
+.sticky .btn{flex:1;box-shadow:0 8px 24px rgba(43,43,43,.3)}
+@media(min-width:760px){.sticky{display:none}footer.site{padding-bottom:36px}}
 </style>
 </head>
 <body>
 <div class="demo" role="note">Demo preview built by David — not the official site.</div>
-<p class="deal">10% off all services · Military discount available</p>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="r" viewBox="0 0 100 100"><rect x="15" y="15" width="70" height="70" rx="14" transform="rotate(45 50 50)" fill="#ff9f00"/><text x="50" y="66" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="46" fill="#fff">R</text></symbol></defs></svg>
+
 <header><div class="wrap">
-  <a class="logo" href="#top">Rob's <span>Honey Do's</span></a>
-  <a class="btn" href="tel:+18649031554">Call (864) 903-1554</a>
+  <a class="brand" href="#top"><svg aria-hidden="true"><use href="#r"/></svg><b>Rob's Honey Do's<small>Handyman services</small></b></a>
+  <a class="btn" href="tel:+18649031554">Call<span>&nbsp;(864) 903-1554</span></a>
 </div></header>
 
 <main id="top">
-<section class="hero" style="padding:0"><div class="wrap">
-  <div class="sign">
-    <h1>No jobs too big, no jobs too small… <em>because we do it all.</em></h1>
-    <p class="lede">Handyman and home repair for Salem and Oconee County. Carpentry, decks, fencing, drywall, plumbing, painting and a lot more. Licensed and insured, 12 years in business.</p>
+<section class="hero"><div class="wrap">
+  <svg class="diamond" viewBox="0 0 100 100" role="img" aria-label="Rob's Honey Do's mark: a white R on an orange diamond"><use href="#r"/></svg>
+  <div>
+    <h1 class="rhyme"><span>No jobs too big,</span> <span>No jobs too small.</span> <span>Call us today,</span> <span>Because we do it all.</span></h1>
+    <p class="lede">Carpentry, decks, fences, drywall, painting, pressure washing and the rest of your list. Rob's Honey Do's has served Salem and Oconee County since 2014.</p>
     <div class="row">
       <a class="btn" href="tel:+18649031554">Call (864) 903-1554</a>
-      <a class="btn dark" href="#quote">Get a free estimate</a>
+      <a class="btn or" href="#list">Build your honey-do list</a>
     </div>
-  </div>
-  <div class="tools">
-    <svg viewBox="0 0 400 360" role="img" aria-label="Illustration of hand tools hanging on a pegboard: claw hammer, adjustable wrench, hand saw, tape measure and paintbrush.">
-      <!-- hooks -->
-      <g stroke="#5C5248" stroke-width="5" fill="none" stroke-linecap="round"><path d="M70 30v18"/><path d="M190 30v18"/><path d="M310 30v18"/><path d="M110 200v16"/><path d="M290 200v16"/></g>
-      <!-- claw hammer -->
-      <g transform="translate(70 48)"><rect x="-7" y="18" width="14" height="120" rx="6" fill="#B07A3E"/><path d="M-34 4h46q10 0 10 10v8h-56z" fill="#6E7275"/><path d="M12 6q20 -6 26 14q-12 -6 -24 2z" fill="#6E7275"/></g>
-      <!-- wrench -->
-      <g transform="translate(190 52)"><rect x="-8" y="22" width="16" height="108" rx="7" fill="#9AA0A4"/><path d="M-22 0a22 22 0 1 0 44 0l-8 0v14h-28v-14z" fill="#9AA0A4"/><circle cx="0" cy="126" r="7" fill="#D8B88A"/></g>
-      <!-- hand saw -->
-      <g transform="translate(310 50)"><path d="M-20 0h40q6 0 6 8v26h-52v-26q0-8 6-8z" fill="#D9601A"/><ellipse cx="0" cy="17" rx="10" ry="7" fill="#D8B88A"/><path d="M-26 34h52l-8 110h-36z" fill="#C8CCCE"/><path d="M-18 144l3 6 3-6 3 6 3-6 3 6 3-6 3 6 3-6" stroke="#6E7275" stroke-width="2" fill="none"/></g>
-      <!-- tape measure -->
-      <g transform="translate(110 216)"><rect x="-38" y="0" width="76" height="70" rx="14" fill="#F2C230"/><circle cx="0" cy="35" r="18" fill="#2B2724"/><rect x="34" y="52" width="46" height="12" fill="#F7E27A"/><g stroke="#2B2724" stroke-width="2"><path d="M44 52v6M52 52v4M60 52v6M68 52v4M76 52v6"/></g></g>
-      <!-- paintbrush -->
-      <g transform="translate(290 216)"><rect x="-7" y="0" width="14" height="70" rx="6" fill="#B07A3E"/><rect x="-16" y="66" width="32" height="14" fill="#9AA0A4"/><path d="M-16 80h32v36q-16 8-32 0z" fill="#D9601A"/></g>
-    </svg>
+    <ul class="perks"><li>Free estimates</li><li>10% off all services</li><li>Military discount</li><li>Licensed &amp; insured</li></ul>
   </div>
 </div></section>
 
-<section id="services"><div class="wrap">
-  <h2>Pick a job off the board</h2>
-  <p class="sub">Every tag is a trade Rob's crew takes on. Tap one to start a quote with it filled in.</p>
-  <ul class="tags">
-    <li class="tag"><b>Plumbing</b><a href="#quote" data-s="Plumbing">Request a quote</a></li>
-    <li class="tag"><b>Carpentry</b><a href="#quote" data-s="Carpentry">Request a quote</a></li>
-    <li class="tag"><b>Framing</b><a href="#quote" data-s="Framing">Request a quote</a></li>
-    <li class="tag"><b>Decks &amp; patios</b><a href="#quote" data-s="Decks and patios">Request a quote</a></li>
-    <li class="tag"><b>Fencing</b><a href="#quote" data-s="Fencing">Request a quote</a></li>
-    <li class="tag"><b>Landscaping</b><a href="#quote" data-s="Landscaping">Request a quote</a></li>
-    <li class="tag"><b>Drywall</b><a href="#quote" data-s="Drywall">Request a quote</a></li>
-    <li class="tag"><b>Tree work</b><a href="#quote" data-s="Tree work">Request a quote</a></li>
-    <li class="tag"><b>Painting</b><a href="#quote" data-s="Painting">Request a quote</a></li>
-    <li class="tag"><b>Pressure washing</b><a href="#quote" data-s="Pressure washing">Request a quote</a></li>
-    <li class="tag"><b>Electrical</b><a href="#quote" data-s="Electrical">Request a quote</a></li>
-    <li class="tag"><b>Roofing</b><a href="#quote" data-s="Roofing">Request a quote</a></li>
-    <li class="tag"><b>Appliance repair</b><a href="#quote" data-s="Appliance repair">Request a quote</a></li>
-    <li class="tag"><b>Custom builds</b><a href="#quote" data-s="Custom builds">Request a quote</a></li>
-  </ul>
+<section id="list"><div class="wrap">
+  <h2>Tick off what needs doing</h2>
+  <p class="sub">Check every job on your list. We'll carry them into the estimate form so Rob sees the whole list at once.</p>
+  <div class="list" id="todo">
+    <div class="cols">
+      <div><h3>Inside</h3>
+        <label class="task"><input type="checkbox" value="Carpentry (cabinets, furniture, railing)"><span>Carpentry: cabinets, furniture, railing</span></label>
+        <label class="task"><input type="checkbox" value="Drywall"><span>Drywall</span></label>
+        <label class="task"><input type="checkbox" value="Painting"><span>Painting</span></label>
+        <label class="task"><input type="checkbox" value="Carpets"><span>Carpets</span></label>
+        <label class="task"><input type="checkbox" value="Appliance repair"><span>Appliance repair</span></label>
+        <label class="task"><input type="checkbox" value="Electrical"><span>Electrical</span></label>
+        <label class="task"><input type="checkbox" value="Plumbing"><span>Plumbing</span></label>
+      </div>
+      <div><h3>Outside</h3>
+        <label class="task"><input type="checkbox" value="Decks and patios"><span>Decks &amp; patios: build, repair, clean, seal</span></label>
+        <label class="task"><input type="checkbox" value="Fencing"><span>Fencing</span></label>
+        <label class="task"><input type="checkbox" value="Pressure washing"><span>Pressure washing</span></label>
+        <label class="task"><input type="checkbox" value="Roofing repairs"><span>Roofing repairs</span></label>
+        <label class="task"><input type="checkbox" value="Landscaping"><span>Mowing, trimming, brush removal</span></label>
+        <label class="task"><input type="checkbox" value="Tree services"><span>Tree services</span></label>
+        <label class="task"><input type="checkbox" value="Masonry"><span>Brick, concrete &amp; stone</span></label>
+      </div>
+      <div><h3>Bigger builds</h3>
+        <label class="task"><input type="checkbox" value="Framing"><span>Framing</span></label>
+        <label class="task"><input type="checkbox" value="Remodeling"><span>Remodeling</span></label>
+        <label class="task"><input type="checkbox" value="Storage shed"><span>Storage sheds</span></label>
+        <label class="task"><input type="checkbox" value="Chicken coop"><span>Chicken coops</span></label>
+        <label class="task"><input type="checkbox" value="Horse stable"><span>Horse stables</span></label>
+        <label class="task"><input type="checkbox" value="Walkways"><span>Walkways</span></label>
+        <label class="task"><input type="checkbox" value="Demolition"><span>Demolition</span></label>
+      </div>
+    </div>
+    <div class="tally"><span id="count" role="status">Nothing checked yet</span><a class="btn" href="#quote">Send my list</a></div>
+  </div>
 </div></section>
 
 <section class="why"><div class="wrap">
   <h2>Why Salem calls Rob</h2>
-  <ul>
-    <li><b>12 years in business</b>Working homes around Salem and Oconee County.</li>
-    <li><b>Licensed &amp; insured</b>Peace of mind on every job, big or small.</li>
-    <li><b>Free estimates</b>Tell Rob what's on your list and get a price first.</li>
-    <li><b>10% off + military discount</b>Savings on all services, and a discount for those who served.</li>
+  <ul class="whys">
+    <li><b>Since 2014</b>Over a decade fixing, building and cleaning up around Oconee County.</li>
+    <li><b>One call</b>Twenty-plus trades, so the whole list goes to one handyman.</li>
+    <li><b>10% off</b>Ten percent off all services, plus a military discount.</li>
+    <li><b>Covered</b>Licensed and insured, with free estimates up front.</li>
   </ul>
 </div></section>
 
 <section class="tb"><div class="wrap">
+  <div>
+    <h2>Never miss a call — we text you back in seconds</h2>
+    <p class="sub">Rob can't grab the phone from the top of a ladder. With missed-call text-back, every caller gets a text right away, so the job doesn't go to the next handyman in the search results.</p>
+  </div>
   <div class="phone" role="img" aria-label="Phone mock-up: a missed call, then an instant text from Rob's Honey Do's and a reply from the caller.">
     <div class="screen" aria-hidden="true">
-      <div class="ph-top"><i>R</i>Rob's Honey Do's</div>
-      <p class="missed">Missed call, 9:12 AM</p>
-      <p class="bub in">Hey, this is Rob's Honey Do's. I'm on a job and missed your call. What's on your list?</p>
-      <p class="bub out">Gate on our fence is sagging and a few deck boards are loose.</p>
-      <p class="bub in">I can handle both. Send a photo or two and I'll call you back this afternoon.</p>
+      <div class="ph-top"><svg><use href="#r"/></svg>Rob's Honey Do's</div>
+      <p class="missed">Missed call, 10:12 AM</p>
+      <p class="bub in">Hi, this is Rob's Honey Do's. Sorry I missed you, I'm on a job. What's on your list?</p>
+      <p class="bub out">Fence gate is sagging and the deck needs sealing before spring.</p>
+      <p class="bub in">I can do both. Text me a couple of photos and I'll call you back today to set up a free estimate.</p>
       <p class="when">Sample conversation</p>
     </div>
   </div>
-  <div>
-    <h2>Never miss a call — we text you back in seconds</h2>
-    <p class="sub">When Rob's under a sink or on a roof, the phone rings out. Missed-call text-back sends the caller a text right away, so the job waits for Rob instead of going to the next handyman.</p>
-  </div>
 </div></section>
 
-<section><div class="wrap">
+<section style="padding-top:0"><div class="wrap">
   <h2>Sample reviews</h2>
   <p class="sub">Placeholders showing where real customer reviews would go.</p>
   <div class="revs">
-    <blockquote class="rev"><p>"Sample review: fixed the fence and the leaky faucet in one visit."</p><footer>Sample customer, Salem</footer></blockquote>
-    <blockquote class="rev"><p>"Sample review: built us a new deck at the lake house."</p><footer>Sample customer, Lake Keowee</footer></blockquote>
-    <blockquote class="rev"><p>"Sample review: knocked out our whole honey-do list."</p><footer>Sample customer, Seneca</footer></blockquote>
+    <blockquote class="rev"><p>"Sample review: Rob knocked out six things on my list in one afternoon."</p><footer>Sample customer, Salem</footer></blockquote>
+    <blockquote class="rev"><p>"Sample review: built us a sturdy chicken coop and cleaned up after."</p><footer>Sample customer, Walhalla</footer></blockquote>
+    <blockquote class="rev"><p>"Sample review: fair, friendly and he called back the same day."</p><footer>Sample customer, Seneca</footer></blockquote>
   </div>
   <span class="note">Placeholder text, not real reviews</span>
 </div></section>
 
-<section id="quote"><div class="wrap split">
+<section id="quote" style="padding-top:0"><div class="wrap split">
   <form id="qf" novalidate aria-labelledby="qh">
-    <h2 id="qh" style="font-size:32px">Get a free estimate</h2>
+    <h2 id="qh">Get a free estimate</h2>
     <div class="two">
       <div class="f"><label for="n">Name *</label><input id="n" name="name" autocomplete="name" required></div>
       <div class="f"><label for="p">Phone *</label><input id="p" name="tel" type="tel" autocomplete="tel" required></div>
     </div>
-    <div class="f"><label for="s">Type of job</label>
-      <select id="s" name="service"><option value="">Choose one</option><option>Plumbing</option><option>Carpentry</option><option>Framing</option><option>Decks and patios</option><option>Fencing</option><option>Landscaping</option><option>Drywall</option><option>Tree work</option><option>Painting</option><option>Pressure washing</option><option>Electrical</option><option>Roofing</option><option>Appliance repair</option><option>Custom builds</option><option>Several things</option></select></div>
-    <div class="f"><label for="d">What's on your list?</label><textarea id="d" name="details" rows="4"></textarea></div>
-    <label style="display:flex;gap:10px;align-items:center;font-weight:600;min-height:44px"><input type="checkbox" name="military" style="width:20px;height:20px">I'm a veteran or active military</label>
-    <button class="btn" type="submit">Send my list</button>
+    <div class="f"><label for="a">Address</label><input id="a" name="address" autocomplete="street-address"></div>
+    <div class="f"><label for="d">Your honey-do list</label><textarea id="d" name="details" rows="5" placeholder="Check jobs above, or type them here"></textarea></div>
+    <button class="btn" type="submit">Send my list to Rob</button>
     <p class="msg" id="qm" role="status"></p>
   </form>
   <div class="area">
     <h3>Service area</h3>
-    <p>Salem and Oconee County, including Lake Keowee homes.</p>
-    <svg class="scmap" viewBox="0 0 400 320" role="img" aria-label="Map of South Carolina with a pin at Salem"><path d="M31.8,30.3L57.2,22.2L59.1,23.9L66.9,19.1L75.0,15.3L82.3,13.5L84.2,14.2L87.6,10.0L89.0,13.2L95.4,11.5L147.8,13.9L177.1,15.2L192.5,16.2L193.0,20.5L191.1,24.4L192.5,26.1L200.8,20.2L212.6,36.3L211.4,47.3L261.1,48.1L281.7,48.6L298.8,48.7L323.3,73.2L331.9,82.6L361.0,111.9L386.9,138.7L383.3,139.3L373.2,143.4L365.7,148.8L355.9,158.6L350.9,165.0L349.0,168.6L344.5,173.3L340.6,180.9L337.0,195.0L337.8,199.4L335.9,203.3L331.9,207.1L325.5,210.4L323.0,218.3L318.3,217.5L313.5,218.8L310.5,215.6L306.0,218.3L303.2,223.4L304.1,225.9L306.3,225.1L306.3,227.8L302.1,229.4L297.1,233.0L294.6,237.2L285.1,242.0L282.3,238.9L279.2,239.5L278.9,242.1L283.7,243.9L282.3,248.7L275.3,252.9L273.4,256.1L270.6,255.7L263.9,257.5L259.1,262.3L257.5,260.8L247.4,268.1L245.2,266.4L241.0,268.7L240.4,266.3L236.8,266.3L235.7,269.7L239.9,276.5L237.9,282.5L229.0,287.5L223.7,289.1L223.2,285.8L217.9,282.5L214.8,284.3L214.2,286.8L217.6,288.0L221.5,292.8L217.3,298.1L210.3,302.9L207.8,302.9L203.1,308.3L204.5,310.0L202.0,309.7L195.8,303.9L192.7,305.3L186.9,302.5L185.5,297.5L186.6,295.4L183.5,290.0L186.3,286.4L184.7,280.3L179.4,272.1L180.5,269.3L174.1,262.8L167.1,258.8L163.7,254.9L165.1,251.6L164.0,247.7L163.7,243.4L162.6,240.8L162.6,233.9L160.1,232.7L159.6,228.7L156.2,223.6L157.6,218.1L152.3,214.6L147.8,209.9L145.3,210.0L137.8,205.6L135.6,201.9L136.1,198.6L133.0,199.0L129.4,195.6L130.5,193.2L122.7,186.5L123.8,183.9L122.7,180.8L124.7,177.3L123.6,175.4L119.4,173.2L114.4,165.7L109.6,162.7L106.3,162.6L102.6,159.5L102.4,156.2L99.9,152.9L98.7,148.0L90.6,140.0L82.6,135.8L77.3,130.0L74.7,129.9L71.7,121.7L67.8,117.8L65.5,112.4L62.2,110.5L60.2,105.0L60.2,100.8L57.2,96.6L56.3,92.6L53.0,90.1L52.1,84.9L49.9,79.8L47.7,78.8L39.9,80.1L33.5,75.9L27.0,67.5L22.3,67.0L13.9,60.3L13.1,55.1L15.3,53.0L15.0,50.1L22.3,41.6L30.9,36.1L31.8,30.3Z" class="m-state"/><circle cx="43.9" cy="60" r="2.6" class="m-dot"/><circle cx="35.3" cy="52.5" r="2.6" class="m-dot"/><circle cx="42.1" cy="40.2" r="10" class="m-halo"/><circle cx="42.1" cy="40.2" r="5" class="m-pin"/><text x="56.1" y="45.2" class="m-label">Salem</text></svg>
-    <h3 style="margin-top:14px">Hours</h3>
+    <svg class="scmap" viewBox="0 0 400 320" role="img" aria-label="Map of South Carolina with a pin at Salem"><path d="M31.8,30.3L57.2,22.2L59.1,23.9L66.9,19.1L75.0,15.3L82.3,13.5L84.2,14.2L87.6,10.0L89.0,13.2L95.4,11.5L147.8,13.9L177.1,15.2L192.5,16.2L193.0,20.5L191.1,24.4L192.5,26.1L200.8,20.2L212.6,36.3L211.4,47.3L261.1,48.1L281.7,48.6L298.8,48.7L323.3,73.2L331.9,82.6L361.0,111.9L386.9,138.7L383.3,139.3L373.2,143.4L365.7,148.8L355.9,158.6L350.9,165.0L349.0,168.6L344.5,173.3L340.6,180.9L337.0,195.0L337.8,199.4L335.9,203.3L331.9,207.1L325.5,210.4L323.0,218.3L318.3,217.5L313.5,218.8L310.5,215.6L306.0,218.3L303.2,223.4L304.1,225.9L306.3,225.1L306.3,227.8L302.1,229.4L297.1,233.0L294.6,237.2L285.1,242.0L282.3,238.9L279.2,239.5L278.9,242.1L283.7,243.9L282.3,248.7L275.3,252.9L273.4,256.1L270.6,255.7L263.9,257.5L259.1,262.3L257.5,260.8L247.4,268.1L245.2,266.4L241.0,268.7L240.4,266.3L236.8,266.3L235.7,269.7L239.9,276.5L237.9,282.5L229.0,287.5L223.7,289.1L223.2,285.8L217.9,282.5L214.8,284.3L214.2,286.8L217.6,288.0L221.5,292.8L217.3,298.1L210.3,302.9L207.8,302.9L203.1,308.3L204.5,310.0L202.0,309.7L195.8,303.9L192.7,305.3L186.9,302.5L185.5,297.5L186.6,295.4L183.5,290.0L186.3,286.4L184.7,280.3L179.4,272.1L180.5,269.3L174.1,262.8L167.1,258.8L163.7,254.9L165.1,251.6L164.0,247.7L163.7,243.4L162.6,240.8L162.6,233.9L160.1,232.7L159.6,228.7L156.2,223.6L157.6,218.1L152.3,214.6L147.8,209.9L145.3,210.0L137.8,205.6L135.6,201.9L136.1,198.6L133.0,199.0L129.4,195.6L130.5,193.2L122.7,186.5L123.8,183.9L122.7,180.8L124.7,177.3L123.6,175.4L119.4,173.2L114.4,165.7L109.6,162.7L106.3,162.6L102.6,159.5L102.4,156.2L99.9,152.9L98.7,148.0L90.6,140.0L82.6,135.8L77.3,130.0L74.7,129.9L71.7,121.7L67.8,117.8L65.5,112.4L62.2,110.5L60.2,105.0L60.2,100.8L57.2,96.6L56.3,92.6L53.0,90.1L52.1,84.9L49.9,79.8L47.7,78.8L39.9,80.1L33.5,75.9L27.0,67.5L22.3,67.0L13.9,60.3L13.1,55.1L15.3,53.0L15.0,50.1L22.3,41.6L30.9,36.1L31.8,30.3Z" class="m-state"/><circle cx="43.9" cy="60" r="2.6" class="m-dot"/><circle cx="35.3" cy="52.5" r="2.6" class="m-dot"/><circle cx="37.1" cy="53.2" r="2.6" class="m-dot"/><circle cx="32.7" cy="61.9" r="2.6" class="m-dot"/><circle cx="42.1" cy="40.2" r="11" class="m-halo"/><circle cx="42.1" cy="40.2" r="5.5" class="m-pin"/><text x="57.1" y="46.2" class="m-label">Salem</text></svg>
+    <p>Salem and the rest of Oconee County.</p>
+    <h3 style="margin-top:18px">Hours</h3>
     <div class="hours"><span>Mon–Sat</span><span>6am–6:30pm</span></div>
-    <p style="margin-top:16px"><a href="tel:+18649031554">(864) 903-1554</a></p>
+    <p style="margin-top:18px">Salem, SC 29676<br><a href="tel:+18649031554">(864) 903-1554</a></p>
   </div>
 </div></section>
 </main>
+
 <footer class="site"><div class="wrap">
   <p><strong>Rob's Honey Do's Handyman Services</strong> · Salem, SC · <a href="tel:+18649031554">(864) 903-1554</a></p>
-  <p style="margin-top:8px">Demo preview built by David. Swap in your real logo, colors and job photos.</p>
+  <p style="margin-top:8px">Demo preview built by David. Send job photos and they go in a gallery here.</p>
 </div></footer>
 <div class="sticky"><a class="btn" href="tel:+18649031554">Call (864) 903-1554</a></div>
 <script>
-document.querySelectorAll('[data-s]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('s').value=a.dataset.s}));
+const boxes=[...document.querySelectorAll('#todo input')],count=document.getElementById('count'),d=document.getElementById('d');
+boxes.forEach(b=>b.addEventListener('change',()=>{const on=boxes.filter(x=>x.checked).map(x=>x.value);count.textContent=on.length?on.length+(on.length>1?' jobs':' job')+' on your list':'Nothing checked yet';d.value=on.map(v=>'- '+v).join('\n')}));
 document.getElementById('qf').addEventListener('submit',e=>{e.preventDefault();const f=e.target;if(!f.checkValidity()){f.reportValidity();return}document.getElementById('qm').textContent='This is a demo form, so nothing was sent. Please call (864) 903-1554.'});
 </script>
 </body>

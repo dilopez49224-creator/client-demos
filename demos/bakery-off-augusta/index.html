@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Bakery off Augusta | Layer Cakes in Greenville, SC</title>
+<meta name="description" content="The Bakery off Augusta on Sevier St in Greenville: layer cakes, a weekly sliced feature and in-store pickup. 98% recommend on Facebook.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#e31a22; --redD:#B5121A; --gray:#a8a9ae; --mist:#EEEEF0; --white:#fff; --choc:#3b2416; --black:#1f1f1f; --muted:#56575C;
+  --sans:'Arimo','Helvetica Neue',Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{font:18px/1.6 var(--sans);color:var(--black);background:var(--white);padding-top:38px;overflow-x:hidden}
+a{color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--black);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.demo{position:fixed;inset:0 0 auto 0;z-index:60;background:var(--black);color:#fff;font:700 13px/1.35 var(--sans);text-align:center;padding:10px 12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;background:var(--red);color:#fff;font:700 17px var(--sans);text-decoration:none;border:0;cursor:pointer;border-radius:0}
+.btn:hover{background:var(--redD)}
+.btn.w{background:#fff;color:var(--red)}.btn.w:hover{background:var(--mist)}
+.btn.k{background:var(--black)}.btn.k:hover{background:#000}
+.cross{display:inline-grid;place-items:center;background:var(--red);flex:none}
+.cross::before{content:"";width:62%;height:20%;background:#fff;box-shadow:none;position:absolute}
+.cross::after{content:"";width:20%;height:62%;background:#fff;position:absolute}
+.cross{position:relative}
+
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-block:14px}
+header img{width:210px;height:auto}
+header .btn{min-height:44px;padding:0 16px;font-size:15px;white-space:nowrap}
+@media(max-width:440px){header img{width:170px}header .btn span{display:none}}
+
+/* hero: a Swiss poster grid. red field, cake photo, gray range below */
+.hero{display:grid}
+.red{background:var(--red);color:#fff;padding:34px 20px 38px;position:relative}
+.red .cross{width:64px;height:64px;background:#fff;margin-bottom:26px}
+.red .cross::before,.red .cross::after{background:var(--red)}
+h1{font:700 clamp(46px,8.4vw,96px)/.95 var(--sans);letter-spacing:-.045em;max-width:9ch}
+.red p{font-size:19px;max-width:34ch;margin:18px 0 24px;color:#FFE9EA}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.cake{margin:0;position:relative;background:var(--choc)}
+.cake img{width:100%;height:100%;object-fit:cover;min-height:280px}
+.cake figcaption{position:absolute;right:0;bottom:0;background:#fff;color:var(--black);font:700 14px var(--sans);padding:8px 12px}
+@media(min-width:900px){.hero{grid-template-columns:5fr 7fr;min-height:560px}.red{padding:56px 48px 48px max(20px,calc((100vw - 1160px)/2 + 20px))}}
+.range{display:block;width:100%;height:auto;background:var(--white)}
+.stripe{background:var(--gray);color:#fff}
+.stripe .wrap{display:flex;flex-wrap:wrap;gap:6px 28px;padding-block:14px;font:700 17px var(--sans)}
+.stripe span{display:flex;align-items:center;gap:10px}
+.stripe span::before{content:"";width:22px;height:5px;background:#fff}
+
+section{padding:72px 0}
+h2{font:700 clamp(32px,5vw,54px)/1 var(--sans);letter-spacing:-.035em;max-width:16ch}
+.sub{color:var(--muted);max-width:56ch;margin-top:12px}
+
+/* menu in a hard grid */
+.grid{display:grid;gap:2px;margin-top:34px;background:var(--black);border:2px solid var(--black)}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr)}}
+.cell{background:#fff;padding:24px 22px 28px;min-height:190px;display:flex;flex-direction:column;gap:8px}
+.cell h3{font:700 26px/1.1 var(--sans);letter-spacing:-.02em}
+.cell.feat{background:var(--red);color:#fff}
+.cell.feat small{font:700 15px var(--sans);color:#FFE0E1}
+.cell .tag{margin-top:auto;font:700 15px var(--sans);color:var(--red)}
+.cell.feat .tag{color:#fff}
+
+.why{background:var(--mist)}
+.nums{display:grid;gap:0;margin-top:32px}
+@media(min-width:780px){.nums{grid-template-columns:repeat(4,1fr)}}
+.num{border-top:2px solid var(--black);padding:16px 18px 22px 0}
+.num b{display:block;font:700 clamp(44px,5vw,60px)/1 var(--sans);letter-spacing:-.04em;color:var(--red);margin-bottom:8px}
+
+/* text-back */
+.tb .wrap{display:grid;gap:36px;align-items:center}
+@media(min-width:860px){.tb .wrap{grid-template-columns:1fr 340px}}
+.phone{width:min(320px,100%);margin-inline:auto;border-radius:40px;background:var(--black);padding:12px}
+.screen{background:#F7F7F8;border-radius:30px;padding:18px 14px 22px;min-height:470px;display:flex;flex-direction:column;gap:10px;font-size:15px}
+.ph-top{display:flex;align-items:center;gap:8px;font-weight:700;padding-bottom:10px;border-bottom:1px solid #DDDDE0}
+.ph-top .cross{width:30px;height:30px}
+.missed{align-self:center;font:700 13px var(--sans);color:var(--redD);background:#fff;padding:4px 10px;border-radius:999px}
+.bub{max-width:85%;padding:10px 13px;border-radius:16px;line-height:1.4}
+.bub.in{background:var(--red);color:#fff;align-self:flex-start;border-bottom-left-radius:4px}
+.bub.out{background:#fff;align-self:flex-end;border-bottom-right-radius:4px;border:1px solid #DDDDE0}
+.when{margin-top:auto;text-align:center;color:var(--muted);font-size:13px}
+
+.revs{display:grid;gap:2px;margin-top:30px;background:var(--gray)}
+@media(min-width:820px){.revs{grid-template-columns:repeat(3,1fr)}}
+.rev{background:#fff;padding:24px}
+.rev footer{margin-top:10px;font-weight:700;color:var(--muted);font-size:15px}
+.note{display:inline-block;margin-top:16px;font:700 14px var(--sans);background:var(--mist);color:var(--redD);padding:6px 12px}
+
+.split{display:grid;gap:44px}
+@media(min-width:900px){.split{grid-template-columns:1.1fr .9fr}}
+form{border:2px solid var(--black);padding:26px;display:grid;gap:16px}
+.f{display:grid;gap:6px}
+label{font-weight:700;font-size:16px}
+input,select,textarea{font:16px var(--sans);padding:12px 14px;border:1.5px solid var(--gray);background:#fff;color:var(--black);width:100%;border-radius:0}
+input:user-invalid,textarea:user-invalid{border-color:var(--red)}
+.two{display:grid;gap:16px}@media(min-width:560px){.two{grid-template-columns:1fr 1fr}}
+.msg{font-weight:700;color:var(--redD)}
+.area h3{font:700 24px var(--sans);letter-spacing:-.02em;margin-bottom:8px}
+.shop{display:flex;gap:16px;align-items:center;margin:4px 0 18px}
+.shop svg{width:120px;height:auto;flex:none}
+.scmap{width:100%;max-width:400px;height:auto;margin:6px 0}
+.m-state{fill:var(--red);stroke:var(--redD);stroke-width:1}
+.m-dot{fill:#fff}.m-halo{fill:#fff;opacity:.9}.m-pin{fill:var(--black)}
+.m-label{font:700 17px var(--sans);fill:var(--black);paint-order:stroke;stroke:#fff;stroke-width:4px}
+.hours{display:grid;grid-template-columns:auto 1fr;gap:4px 18px}
+footer.site{background:var(--black);color:#D8D8DB;padding:36px 0 100px;font-size:15px}
+footer.site a{color:#fff}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:flex}
+.sticky .btn{flex:1;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+@media(min-width:760px){.sticky{display:none}footer.site{padding-bottom:36px}}
+</style>
+</head>
+<body>
+<div class="demo" role="note">Demo preview built by David — not the official site.</div>
+
+<header><div class="wrap">
+  <a href="#top"><img src="img/logo.webp" width="657" height="222" alt="The Bakery off Augusta logo: red square with a white cross beside the word Bakery in red, gray mountains behind, and Off Augusta on a gray band"></a>
+  <a class="btn" href="tel:+18642828580">Call<span>&nbsp;(864) 282-8580</span></a>
+</div></header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="red">
+    <span class="cross" aria-hidden="true"></span>
+    <h1>Cake, by the layer or the slice.</h1>
+    <p>Layer cakes and baked goods from a little white cottage on Sevier St, just off Augusta. Order ahead and pick up in store.</p>
+    <div class="row">
+      <a class="btn w" href="#order">Request a cake</a>
+      <a class="btn k" href="tel:+18642828580">Call (864) 282-8580</a>
+    </div>
+  </div>
+  <figure class="cake">
+    <img src="img/chocolate-holly-layer-cake.webp" width="720" height="513" alt="Chocolate layer cake with chocolate buttercream and red-and-green holly piping, one slice cut out and plated">
+    <figcaption>From the bakery's own Facebook</figcaption>
+  </figure>
+</section>
+<svg class="range" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90 L0 70 L120 40 L190 58 L310 12 L400 50 L470 30 L560 64 L700 22 L790 52 L880 8 L990 54 L1080 34 L1180 60 L1290 20 L1380 48 L1440 36 L1440 90Z" fill="#a8a9ae"/><path d="M310 12 L292 22 L304 20 L318 28 L328 20Z M880 8 L862 20 L876 16 L890 26 L898 17Z M1290 20 L1274 30 L1288 26 L1300 34 L1308 27Z" fill="#fff"/></svg>
+<div class="stripe"><div class="wrap"><span>98% recommend</span><span>283 Facebook reviews</span><span>In-store pickup</span></div></div>
+
+<section id="menu"><div class="wrap">
+  <h2>What's on the counter</h2>
+  <p class="sub">Whole cakes for the table, a slice for right now, and a new sliced feature every week.</p>
+  <div class="grid">
+    <div class="cell feat"><small>Sliced feature of the week</small><h3>Bûche de Noël</h3><p>A new cake by the slice each week. Follow the Facebook page for what's next.</p><span class="tag">This week, from the Dec 1 post</span></div>
+    <div class="cell"><h3>Layer cakes</h3><p>Whole layer cakes. A five-star review singles out the coconut and the strawberry.</p><span class="tag">Order ahead</span></div>
+    <div class="cell"><h3>Baked goods</h3><p>Baked goods to grab at the counter on your way through.</p><span class="tag">In-store pickup</span></div>
+  </div>
+</div></section>
+
+<section class="why"><div class="wrap">
+  <h2>Greenville's cake stop</h2>
+  <div class="nums">
+    <div class="num"><b>98%</b>Recommend on Facebook, from 283 reviews.</div>
+    <div class="num"><b>7.8K</b>Facebook followers watching for the weekly slice.</div>
+    <div class="num"><b>496</b>Check-ins at the cottage on Sevier St.</div>
+    <div class="num"><b>6</b>Days a week: Mon–Fri 7–6, Sat 8–4.</div>
+  </div>
+</div></section>
+
+<section class="tb"><div class="wrap">
+  <div>
+    <h2>Never miss a call — we text you back in seconds</h2>
+    <p class="sub">With frosting on your hands, the phone keeps ringing. Missed-call text-back sends the caller a text right away, so a birthday cake order doesn't go to the next bakery on the list.</p>
+  </div>
+  <div class="phone" role="img" aria-label="Phone mock-up: a missed call, then an instant text from The Bakery off Augusta and a reply from the caller.">
+    <div class="screen" aria-hidden="true">
+      <div class="ph-top"><span class="cross"></span>The Bakery off Augusta</div>
+      <p class="missed">Missed call, 9:34 AM</p>
+      <p class="bub in">Hi, this is The Bakery off Augusta! Sorry we missed you, we're elbow-deep in buttercream. How can we help?</p>
+      <p class="bub out">Can I get a coconut layer cake for Saturday? It's for 12.</p>
+      <p class="bub in">We'll check the schedule and call you back within the hour to confirm.</p>
+      <p class="when">Sample conversation</p>
+    </div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <h2>Sample reviews</h2>
+  <p class="sub">Placeholders showing where real customer reviews would go.</p>
+  <div class="revs">
+    <blockquote class="rev"><p>"Sample review: the coconut cake disappeared before the candles were out."</p><footer>Sample customer, Greenville</footer></blockquote>
+    <blockquote class="rev"><p>"Sample review: I stop in every week for whatever the slice is."</p><footer>Sample customer, Augusta Rd</footer></blockquote>
+    <blockquote class="rev"><p>"Sample review: ordered a strawberry cake for the office and everyone asked where it came from."</p><footer>Sample customer, Mauldin</footer></blockquote>
+  </div>
+  <span class="note">Placeholder text, not real reviews</span>
+</div></section>
+
+<section id="order" style="padding-top:0"><div class="wrap split">
+  <form id="qf" novalidate aria-labelledby="qh">
+    <h2 id="qh">Request a cake</h2>
+    <div class="two">
+      <div class="f"><label for="n">Name *</label><input id="n" name="name" autocomplete="name" required></div>
+      <div class="f"><label for="p">Phone *</label><input id="p" name="tel" type="tel" autocomplete="tel" required></div>
+    </div>
+    <div class="two">
+      <div class="f"><label for="dt">Pickup date</label><input id="dt" name="date" type="date"></div>
+      <div class="f"><label for="s">Serves about</label><input id="s" name="serves" type="number" min="1" inputmode="numeric"></div>
+    </div>
+    <div class="f"><label for="d">What kind of cake?</label><textarea id="d" name="details" rows="4" placeholder="Flavor, occasion, any writing on top"></textarea></div>
+    <button class="btn" type="submit">Send cake request</button>
+    <p class="msg" id="qm" role="status"></p>
+  </form>
+  <div class="area">
+    <h3>Find the white cottage</h3>
+    <div class="shop">
+      <svg viewBox="0 0 120 92" role="img" aria-label="Drawing of the bakery: a small white cottage with red shutters">
+        <path d="M8 40 L60 8 L112 40Z" fill="#a8a9ae"/><rect x="16" y="40" width="88" height="48" fill="#fff" stroke="#1f1f1f" stroke-width="2"/>
+        <rect x="22" y="50" width="6" height="18" fill="#e31a22"/><rect x="29" y="50" width="16" height="18" fill="#cfe1ee" stroke="#1f1f1f"/><rect x="46" y="50" width="6" height="18" fill="#e31a22"/>
+        <rect x="68" y="50" width="6" height="18" fill="#e31a22"/><rect x="75" y="50" width="16" height="18" fill="#cfe1ee" stroke="#1f1f1f"/><rect x="92" y="50" width="6" height="18" fill="#e31a22"/>
+        <rect x="54" y="62" width="12" height="26" fill="#e31a22"/><rect x="0" y="88" width="120" height="4" fill="#1f1f1f"/>
+      </svg>
+      <p>11 Sevier St, Greenville, SC 29605. Off Augusta, behind the Walgreens and Gourmet Pizza.</p>
+    </div>
+    <svg class="scmap" viewBox="0 0 400 320" role="img" aria-label="Map of South Carolina with a pin at Greenville"><path d="M31.8,30.3L57.2,22.2L59.1,23.9L66.9,19.1L75.0,15.3L82.3,13.5L84.2,14.2L87.6,10.0L89.0,13.2L95.4,11.5L147.8,13.9L177.1,15.2L192.5,16.2L193.0,20.5L191.1,24.4L192.5,26.1L200.8,20.2L212.6,36.3L211.4,47.3L261.1,48.1L281.7,48.6L298.8,48.7L323.3,73.2L331.9,82.6L361.0,111.9L386.9,138.7L383.3,139.3L373.2,143.4L365.7,148.8L355.9,158.6L350.9,165.0L349.0,168.6L344.5,173.3L340.6,180.9L337.0,195.0L337.8,199.4L335.9,203.3L331.9,207.1L325.5,210.4L323.0,218.3L318.3,217.5L313.5,218.8L310.5,215.6L306.0,218.3L303.2,223.4L304.1,225.9L306.3,225.1L306.3,227.8L302.1,229.4L297.1,233.0L294.6,237.2L285.1,242.0L282.3,238.9L279.2,239.5L278.9,242.1L283.7,243.9L282.3,248.7L275.3,252.9L273.4,256.1L270.6,255.7L263.9,257.5L259.1,262.3L257.5,260.8L247.4,268.1L245.2,266.4L241.0,268.7L240.4,266.3L236.8,266.3L235.7,269.7L239.9,276.5L237.9,282.5L229.0,287.5L223.7,289.1L223.2,285.8L217.9,282.5L214.8,284.3L214.2,286.8L217.6,288.0L221.5,292.8L217.3,298.1L210.3,302.9L207.8,302.9L203.1,308.3L204.5,310.0L202.0,309.7L195.8,303.9L192.7,305.3L186.9,302.5L185.5,297.5L186.6,295.4L183.5,290.0L186.3,286.4L184.7,280.3L179.4,272.1L180.5,269.3L174.1,262.8L167.1,258.8L163.7,254.9L165.1,251.6L164.0,247.7L163.7,243.4L162.6,240.8L162.6,233.9L160.1,232.7L159.6,228.7L156.2,223.6L157.6,218.1L152.3,214.6L147.8,209.9L145.3,210.0L137.8,205.6L135.6,201.9L136.1,198.6L133.0,199.0L129.4,195.6L130.5,193.2L122.7,186.5L123.8,183.9L122.7,180.8L124.7,177.3L123.6,175.4L119.4,173.2L114.4,165.7L109.6,162.7L106.3,162.6L102.6,159.5L102.4,156.2L99.9,152.9L98.7,148.0L90.6,140.0L82.6,135.8L77.3,130.0L74.7,129.9L71.7,121.7L67.8,117.8L65.5,112.4L62.2,110.5L60.2,105.0L60.2,100.8L57.2,96.6L56.3,92.6L53.0,90.1L52.1,84.9L49.9,79.8L47.7,78.8L39.9,80.1L33.5,75.9L27.0,67.5L22.3,67.0L13.9,60.3L13.1,55.1L15.3,53.0L15.0,50.1L22.3,41.6L30.9,36.1L31.8,30.3Z" class="m-state"/><circle cx="87.3" cy="44.2" r="11" class="m-halo"/><circle cx="87.3" cy="44.2" r="5.5" class="m-pin"/><text x="102.3" y="50.2" class="m-label">Greenville</text></svg>
+    <h3 style="margin-top:12px">Hours</h3>
+    <div class="hours"><span>Mon–Fri</span><span>7am–6pm</span><span>Sat</span><span>8am–4pm</span></div>
+    <p style="margin-top:18px"><a href="tel:+18642828580">(864) 282-8580</a><br><a href="mailto:thebakeryoffaugusta@gmail.com">thebakeryoffaugusta@gmail.com</a></p>
+  </div>
+</div></section>
+</main>
+
+<footer class="site"><div class="wrap">
+  <p><strong>The Bakery off Augusta</strong> · 11 Sevier St, Greenville, SC · <a href="tel:+18642828580">(864) 282-8580</a></p>
+  <p style="margin-top:8px">Demo preview built by David. Logo, colors and cake photo from your Facebook page.</p>
+</div></footer>
+<div class="sticky"><a class="btn" href="tel:+18642828580">Call (864) 282-8580</a></div>
+<script>
+document.getElementById('qf').addEventListener('submit',e=>{e.preventDefault();const f=e.target;if(!f.checkValidity()){f.reportValidity();return}document.getElementById('qm').textContent='This is a demo form, so nothing was sent. Please call (864) 282-8580.'});
+</script>
+</body>
+</html>
